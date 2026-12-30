@@ -25,6 +25,7 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.ToggleButton
 import androidx.compose.material3.ToggleButtonDefaults
+import androidx.compose.material3.ToggleButtonShapes
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
@@ -103,12 +104,12 @@ fun LogsActionsSection(
                 modifier = Modifier
                     .weight(1f)
                     .fillMaxHeight(),
-                shapes = ToggleButtonDefaults.shapes(
+                shapes = ToggleButtonShapes(
                     shape = downloadShape,
                     pressedShape = downloadShape,
                     checkedShape = downloadShape
                 ),
-                colors = ToggleButtonDefaults.toggleButtonColors(
+                colors = ToggleButtonDefaults.colors(
                     containerColor = MaterialTheme.colorScheme.surfaceContainer,
                     contentColor = MaterialTheme.colorScheme.onSurface
                 )
@@ -134,12 +135,12 @@ fun LogsActionsSection(
                     modifier = Modifier
                         .weight(1f)
                         .fillMaxHeight(),
-                    shapes = ToggleButtonDefaults.shapes(
+                    shapes = ToggleButtonShapes(
                         shape = clearShape,
                         pressedShape = clearShape,
                         checkedShape = clearShape
                     ),
-                    colors = ToggleButtonDefaults.toggleButtonColors(
+                    colors = ToggleButtonDefaults.colors(
                         containerColor = MaterialTheme.colorScheme.surfaceContainer,
                         contentColor = MaterialTheme.colorScheme.error
                     )
@@ -225,7 +226,7 @@ fun ProfileActionsSection(
                         index == actionKeys.size - 1 -> RoundedCornerShape(bottomEnd = cornerRadius, topEnd = cornerRadius)
                         else -> RoundedCornerShape(0.dp)
                     }
-                    val shapes = ToggleButtonDefaults.shapes(
+                    val shapes = ToggleButtonShapes(
                         shape = shape,
                         pressedShape = shape,
                         checkedShape = shape
@@ -258,7 +259,7 @@ fun ProfileActionsSection(
                             .weight(1f)
                             .fillMaxHeight(),
                         shapes = shapes,
-                        colors = ToggleButtonDefaults.toggleButtonColors(
+                        colors = ToggleButtonDefaults.colors(
                             containerColor = MaterialTheme.colorScheme.surfaceContainer,
                             contentColor = if (isDestructive) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurface
                         )
