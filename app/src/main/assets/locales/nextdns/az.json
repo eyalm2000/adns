@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "beta",
     "cancel": "Ləğv et",
     "add": "Əlavə et",
     "save": "Yadda saxla",
@@ -702,11 +701,6 @@
       "description": "Süni intellekt texnologiyamız vasitəsilə milyonlarla təhlükəni bloklayın; bu, yüzlərlə siqnal, terabaytlarla təlim məlumatı və real vaxt rejimində qərar qəbul etmə imkanı ilə DNS üçün sıfırdan hazırlanmış xüsusi süni intellekt mühərrikidir. Bura IDN homoqrafları, \"typosquatting\" (yazılış səhvlərindən sui-istifadə), \"combosquatting\" (ad birləşmələri ilə saxtakarlıq), DGA domenləri, brend təqlidi, giriş məlumatlarının ələ keçirilməsi, zərərli proqramların yayılması və zərərli infrastrukturu gizlətmək üçün istifadə olunan aldadıcı veb-saytlar daxildir.",
       "enable": "Süni intellekt əsaslı təhdid aşkarlanmasını aktivləşdirin"
     },
-    "googleSafeBrowsing": {
-      "name": "Google Təhlükəsiz Baxış",
-      "description": "\"Google Safe Browsing\" — təhlükəli veb-saytları aşkar etmək üçün gündə milyardlarla URL-i yoxlayan texnologiya — vasitəsilə zərərli proqram və fişinq domenlərini bloklayın. Bəzi brauzerlərə quraşdırılmış versiyadan fərqli olaraq, bu sistem sizin ictimai IP ünvanınızı təhlükələrlə əlaqələndirmir və bloklamanın yan keçilməsinə imkan vermir.",
-      "enable": "Google Təhlükəsiz Baxışı aktivləşdirin"
-    },
     "cryptojacking": {
       "name": "Kriptovalyuta mayninqi",
       "description": "Cihazlarınızın kriptovalyuta mayninqi üçün icazəsiz istifadəsi olan \"kripto-jekinq\"in (cryptojacking) qarşısını almağa kömək etmək məqsədilə kriptovalyuta mayninqi domenlərini bloklayın.",
@@ -727,11 +721,6 @@
       "description": "Brauzerdə veb-sayt ünvanını səhv daxil edən istifadəçiləri hədəf alan zərərli subyektlər tərəfindən qeydiyyatdan keçirilmiş domenləri bloklayın (məsələn, google.com əvəzinə gooogle.com).",
       "enable": "Tayposkvatinqin qarşısını alın"
     },
-    "dga": {
-      "name": "Domen Generasiya Alqoritmləri",
-      "description": "Müxtəlif zərərli proqram ailələri tərəfindən idarəetmə serverləri ilə əlaqə nöqtəsi kimi istifadə olunan və Domen Generasiyası Alqoritmləri (DGA) vasitəsilə yaradılan domenləri bloklayın.",
-      "enable": "DGA domenlərini bloklayın"
-    },
     "nrd": {
       "name": "Yeni qeydiyyatdan keçmiş domenlər",
       "description": "Son 30 gün ərzində qeydiyyatdan keçmiş domenləri bloklayın. Məlumdur ki, təhlükə törədən subyektlər zərərli kampaniyalar həyata keçirmək üçün bu cür domenlərə üstünlük verirlər.",
@@ -747,20 +736,6 @@
       "name": "Park edilmiş domenlər",
       "description": "\"Park edilmiş\" domenlər (parked domains) çox vaxt reklamlarla dolu olan və heç bir dəyər daşımayan tək səhifəli veb-saytlardır. Belə domenlərdən gəlir əldə edilməsi prosesi reklam şəbəkələri və yönləndirmələr vasitəsilə ziyarətçiləri fırıldaqçılıq halları, fişinq səhifələri və zərərli faylların yüklənməsi təhlükəsi ilə üz-üzə qoya bilər.",
       "enable": "Park edilmiş domenləri bloklayın"
-    },
-    "tld": {
-      "name": "Yüksək səviyyəli domenlər (TLD-lər)",
-      "description": "Müəyyən yuxarı səviyyəli domenlərə (TLD) aid bütün domenləri və alt domenləri bloklayın.",
-      "add": "TLD əlavə edin",
-      "sections": {
-        "spamhaus": "Spamhaus-a görə ən çox sui-istifadə edilən TLD-lər",
-        "all": "Bütün TLD-lər"
-      }
-    },
-    "csam": {
-      "name": "Uşaqlara qarşı cinsi istismar materialları (CSAM)",
-      "description": "Kanada Uşaqların Müdafiəsi Mərkəzi tərəfindən idarə olunan \"Project Arachnid\"in köməyi ilə uşaqlara qarşı cinsi istismar materiallarını yerləşdirən domenləri bloklayın. Domen bloklandıqda \"Project Arachnid\"ə heç bir məlumat ötürülmür.",
-      "enable": "Uşaqlara qarşı cinsi istismar materiallarını bloklayın"
     },
     "newlyActiveDomains": {
       "name": "Yeni aktivləşən domenlər",
@@ -826,8 +801,7 @@
       "updated": "Yenilənib <1></1>",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "NextDNS Reklam və İzləyici Bloklama Siyahısı",
-          "description": "Bütün ölkələrdə reklamları və izləyiciləri bloklamaq üçün əhatəli bloklama siyahısı. Bu, ilkin istifadə üçün tövsiyə olunan bloklama siyahısıdır."
+          "name": "NextDNS Reklam və İzləyici Bloklama Siyahısı"
         }
       },
       "sortBy": {
@@ -1027,7 +1001,6 @@
       "required": "Domen daxil edin.",
       "ip": "IP ünvanı deyil, domen daxil edin.",
       "invalid": "Etibarlı domen daxil edin.",
-      "tld": "Görünür, siz bütün bir TLD-ni bloklamağa çalışırsınız. Zəhmət olmasa, Təhlükəsizlik bölməsindəki \"Yuxarı Səviyyəli Domenlər\" (TLD-lər) funksiyasından istifadə edin.",
       "exists": "Bu domen artıq əlavə edilib."
     },
     "empty": "Hələ heç bir domen yoxdur.",
@@ -1415,6 +1388,11 @@
       "name": "Yaş təsdiqini keçin",
       "description": "Girişə icazə verməzdən əvvəl ziyarətçinin yaşını təsdiqləmək üçün yetkin məzmun saytları kimi müəyyən veb saytlar tərəfindən istifadə edilən yaş yoxlamalarını avtomatik olaraq keçin.",
       "acknowledgment": "Bu funksiyanı aktivləşdirməklə siz məzmuna daxil olmaq üçün qanuni yaş həddinə uyğun olduğunuzu təsdiqləyirsiniz."
+    },
+    "csam": {
+      "name": "Uşaqlara qarşı cinsi istismar materialları (CSAM)",
+      "description": "Kanada Uşaqların Müdafiəsi Mərkəzi tərəfindən idarə olunan \"Project Arachnid\"in köməyi ilə uşaqlara qarşı cinsi istismar materiallarını yerləşdirən domenləri bloklayın. Domen bloklandıqda \"Project Arachnid\"ə heç bir məlumat ötürülmür.",
+      "enable": "Uşaqlara qarşı cinsi istismar materiallarını bloklayın"
     }
   }
 }

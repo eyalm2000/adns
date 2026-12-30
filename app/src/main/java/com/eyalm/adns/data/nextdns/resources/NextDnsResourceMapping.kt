@@ -6,7 +6,6 @@ import com.eyalm.adns.data.nextdns.model.ListIcon
 import com.eyalm.adns.data.nextdns.model.nextDnsFaviconUrl
 import com.google.gson.JsonArray
 import com.google.gson.JsonObject
-import java.net.IDN
 import java.net.URI
 import java.time.Instant
 import java.util.Locale
@@ -27,15 +26,6 @@ fun mapServerResourceItems(
     val id = objectValue.stringOrNull("id") ?: return@mapIndexedNotNull null
 
     when (feature) {
-        "tlds" -> NextDnsResourceItem(
-            id = id,
-            name = ".${IDN.toUnicode(id)}",
-            spamhausRank = objectValue.intOrNull("spamhaus")
-                ?.coerceAtLeast(0)
-                ?: 0,
-            sourceIndex = index,
-        )
-
         "blocklists" -> NextDnsResourceItem(
             id = id,
             name = objectValue.stringOrNull("name")
@@ -85,11 +75,6 @@ fun orderResourceItems(
     feature: String,
     blocklistSort: BlocklistSort = BlocklistSort.Popularity,
 ): List<NextDnsResourceItem> = when (feature) {
-    "tlds" -> items.sortedWith(
-        compareByDescending<NextDnsResourceItem> { it.spamhausRank }
-            .thenBy { it.id.lowercase(Locale.ROOT) }
-    )
-
     "blocklists" -> when (blocklistSort) {
         BlocklistSort.Popularity -> items.sortedBy(NextDnsResourceItem::sourceIndex)
         BlocklistSort.Name -> items.sortedWith(

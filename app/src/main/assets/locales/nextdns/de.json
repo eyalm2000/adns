@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "beta",
     "preview": "Vorabzugang",
     "cancel": "Abbrechen",
     "add": "Hinzufügen",
@@ -701,11 +700,6 @@
       "description": "Blockieren Sie Millionen von Bedrohungen, die von unserer KI-Technologie erkannt werden – einer proprietären KI-Engine, die von Grund auf für DNS entwickelt wurde, Hunderte von Signalen und Terabytes an Trainingsdaten nutzt und Entscheidungen in Echtzeit trifft. Dazu gehören IDN-Homographen, Typosquatting, Combosquatting, DGA-Domains, Markenimitation, das Abgreifen von Zugangsdaten, die Verbreitung von Malware sowie Tarnwebsites, die zur Verschleierung bösartiger Infrastruktur dienen.",
       "enable": "KI-basierte Bedrohungserkennung aktivieren"
     },
-    "googleSafeBrowsing": {
-      "name": "Google Safe Browsing",
-      "description": "Blockieren Sie Malware- und Phishing-Domains mithilfe von Google Safe Browsing – einer Technologie, mit der Milliarden von URLs pro Tag auf unsichere Websites untersucht werden. Im Gegensatz zu der in einigen Browsern eingebetteten Version wird Ihre öffentliche IP-Adresse hierdurch nicht mit Bedrohungen verknüpft und die Umgehung der Blockierung ist nicht möglich.",
-      "enable": "Google Safe Browsing aktivieren"
-    },
     "cryptojacking": {
       "name": "Mining von Kryptowährungen",
       "description": "Blockieren Sie Domains für das Mining von Kryptowährungen. Das hilft, Kryptojacking zu verhindern – die unbefugte Verwendung Ihrer Geräte zum Minen von Kryptowährungen.",
@@ -726,11 +720,6 @@
       "description": "Blockieren Sie Domains, die von böswilligen Akteuren registriert wurden und auf Benutzer abzielen, die eine Website-Adresse falsch in ihren Browser eingeben – beispielsweise gooogle.com statt google.com.",
       "enable": "Typosquatting blockieren"
     },
-    "dga": {
-      "name": "Domain-Generierungs-Algorithmen",
-      "description": "Blockieren Sie Domains, die von Domain-Generierungs-Algorithmen (DGA) erzeugt und von verschiedenen Malware-Familien als Kontaktpunkte zu ihren Command-and-Control-Servern verwendet werden.",
-      "enable": "DGA-Domains blockieren"
-    },
     "nrd": {
       "name": "Neu registrierte Domains",
       "description": "Blockieren Sie Domains, die vor weniger als 30 Tagen registriert wurden. Es ist bekannt, dass diese Domains von Bedrohungsakteuren bevorzugt werden, um böswillige Kampagnen zu starten.",
@@ -746,20 +735,6 @@
       "name": "Geparkte Domains",
       "description": "Geparkte Domains sind Websites mit einer einzigen Seite, die oft voller Werbung sind und keinen Mehrwert bieten. Ihre Monetarisierung kann Besucher über Werbenetzwerke und Weiterleitungen Betrugsversuchen, Phishing-Seiten und schädlichen Downloads aussetzen.",
       "enable": "Geparkte Domains blockieren"
-    },
-    "tld": {
-      "name": "Top-Level-Domains (TLDs)",
-      "description": "Blockieren Sie alle Domains und Subdomains, die zu bestimmten TLDs gehören.",
-      "add": "TLD hinzufügen",
-      "sections": {
-        "spamhaus": "Am häufigsten missbrauchte TLDs laut Spamhaus",
-        "all": "Alle TLDs"
-      }
-    },
-    "csam": {
-      "name": "Darstellungen sexuellen Kindesmissbrauchs (CSAM)",
-      "description": "Blockieren Sie mithilfe von Project Arachnid Domains, die Darstellungen sexuellen Kindesmissbrauchs hosten. Project Arachnid wird vom Canadian Centre for Child Protection betrieben. Beim Blockieren einer Domain werden keine Informationen an Project Arachnid zurückgesendet.",
-      "enable": "Darstellungen sexuellen Kindesmissbrauchs blockieren"
     },
     "newlyActiveDomains": {
       "name": "Neu aktive Domains",
@@ -827,8 +802,7 @@
       "updated": "Aktualisiert <1></1>",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "NextDNS-Blockliste für Werbung und Tracker",
-          "description": "Eine umfassende Blockliste zum Blockieren von Werbung und Trackern in allen Ländern. Dies ist die empfohlene Starterblockliste."
+          "name": "NextDNS-Blockliste für Werbung und Tracker"
         }
       },
       "sortBy": {
@@ -1005,7 +979,6 @@
       "required": "Geben Sie eine Domain ein.",
       "ip": "Geben Sie eine Domain ein, keine IP-Adresse.",
       "invalid": "Geben Sie eine gültige Domain ein.",
-      "tld": "Es sieht so aus, als würden Sie versuchen, eine gesamte TLD zu blockieren. Verwenden Sie dazu die Funktion „Top-Level-Domains (TLDs)“ im Abschnitt „Sicherheit“.",
       "exists": "Diese Domain wurde bereits hinzugefügt."
     },
     "empty": "Noch keine Domains.",
@@ -1393,6 +1366,11 @@
       "confirm": {
         "text": "Sind Sie sicher, dass Sie <1>{{name}}</1> verlassen möchten? Diese Aktion kann nicht rückgängig gemacht werden."
       }
+    },
+    "csam": {
+      "name": "Darstellungen sexuellen Kindesmissbrauchs (CSAM)",
+      "description": "Blockieren Sie mithilfe von Project Arachnid Domains, die Darstellungen sexuellen Kindesmissbrauchs hosten. Project Arachnid wird vom Canadian Centre for Child Protection betrieben. Beim Blockieren einer Domain werden keine Informationen an Project Arachnid zurückgesendet.",
+      "enable": "Darstellungen sexuellen Kindesmissbrauchs blockieren"
     }
   }
 }

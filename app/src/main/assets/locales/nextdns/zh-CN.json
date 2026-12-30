@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "测试版",
     "preview": "抢先体验",
     "cancel": "取消",
     "add": "添加",
@@ -699,11 +698,6 @@
       "description": "拦截由我们的 AI 技术检测到的数百万威胁——这是专为 DNS 从零设计的专有 AI 引擎，结合数百个信号、TB 级训练数据和实时决策能力。涵盖 IDN 同形异义字、误植域名、组合域名抢注、DGA 域名、品牌仿冒、凭据窃取、恶意软件分发，以及用于掩盖恶意基础设施的伪装网站。",
       "enable": "启用 AI 驱动的威胁检测"
     },
-    "googleSafeBrowsing": {
-      "name": "Google 安全浏览",
-      "description": "使用 Google 安全浏览拦截恶意软件和网络钓鱼域名。该技术每天检查数十亿个网址，以发现不安全的网站。与某些浏览器内置的版本不同，此功能不会将你的公网 IP 地址与威胁关联，也不允许绕过拦截。",
-      "enable": "启用 Google 安全浏览"
-    },
     "cryptojacking": {
       "name": "加密货币挖矿",
       "description": "拦截用于加密货币挖矿的域名，帮助防范加密劫持，即未经授权使用你的设备挖掘加密货币的行为。",
@@ -724,11 +718,6 @@
       "description": "拦截恶意行为者注册的域名，这些域名以在浏览器中输错网址的用户为目标，例如将 google.com 误输为 gooogle.com。",
       "enable": "拦截误植域名"
     },
-    "dga": {
-      "name": "域名生成算法",
-      "description": "拦截由域名生成算法（DGA）生成的域名，这些域名被各类恶意软件用作与其命令与控制服务器的联络点。",
-      "enable": "拦截 DGA 域名"
-    },
     "nrd": {
       "name": "新注册域名",
       "description": "拦截注册未满 30 天的域名。攻击者往往偏爱使用这类域名开展恶意活动。",
@@ -744,20 +733,6 @@
       "name": "停放域名",
       "description": "停放域名通常是充满广告、没有实质价值的单页网站。停放域名的盈利机制可能通过广告网络和重定向，让访客接触到诈骗、钓鱼页面和恶意下载。",
       "enable": "拦截停放域名"
-    },
-    "tld": {
-      "name": "顶级域名（TLD）",
-      "description": "拦截属于指定 TLD 的所有域名和子域名。",
-      "add": "添加顶级域名",
-      "sections": {
-        "spamhaus": "Spamhaus 统计的滥用最严重的 TLD",
-        "all": "所有顶级域名"
-      }
-    },
-    "csam": {
-      "name": "儿童性虐待材料（CSAM）",
-      "description": "借助加拿大儿童保护中心运营的 Project Arachnid，拦截托管儿童性虐待材料的域名。拦截域名时，不会向 Project Arachnid 发送任何信息。",
-      "enable": "拦截儿童性虐待材料"
     },
     "newlyActiveDomains": {
       "name": "新活跃域名",
@@ -824,8 +799,7 @@
       "updated": "<1></1>已更新",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "NextDNS 广告和跟踪器拦截列表",
-          "description": "一份全面的拦截列表，可拦截所有国家/地区的广告和跟踪器。这是推荐的入门拦截列表。"
+          "name": "NextDNS 广告和跟踪器拦截列表"
         }
       },
       "sortBy": {
@@ -1002,7 +976,6 @@
       "required": "请输入一个域名。",
       "ip": "请输入域名，而不是 IP 地址。",
       "invalid": "请输入有效的域名。",
-      "tld": "你似乎想拦截整个顶级域名（TLD）。请使用“安全”部分中的“顶级域名（TLD）”功能。",
       "exists": "该域名已经添加过了。"
     },
     "empty": "尚无域名。",
@@ -1384,6 +1357,11 @@
       "confirm": {
         "text": "你确定要离开 <1>{{name}}</1> 吗？此操作无法撤销。"
       }
+    },
+    "csam": {
+      "name": "儿童性虐待材料（CSAM）",
+      "description": "借助加拿大儿童保护中心运营的 Project Arachnid，拦截托管儿童性虐待材料的域名。拦截域名时，不会向 Project Arachnid 发送任何信息。",
+      "enable": "拦截儿童性虐待材料"
     }
   }
 }

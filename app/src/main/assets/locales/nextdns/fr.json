@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "bêta",
     "preview": "Accès anticipé",
     "cancel": "Annuler",
     "add": "Ajouter",
@@ -701,11 +700,6 @@
       "description": "Bloquez des millions de menaces détectées par notre technologie d'IA — un moteur d'IA propriétaire conçu de A à Z pour le DNS, utilisant des centaines de signaux, des téraoctets de données d'entraînement et une prise de décision en temps réel. Inclut les homographes IDN, le typosquattage, le combosquattage, les domaines DGA, l'usurpation de marque, le vol d'identifiants, la distribution de logiciels malveillants et les sites web de façade utilisés pour dissimuler une infrastructure malveillante.",
       "enable": "Activer la détection des menaces basée sur l'IA"
     },
-    "googleSafeBrowsing": {
-      "name": "Navigation sécurisée Google",
-      "description": "Bloquez les domaines diffusant des logiciels malveillants ou utilisés pour le phishing grâce à la navigation sécurisée Google — une technologie qui examine des milliards d'URL par jour à la recherche de sites dangereux. Contrairement à la version intégrée à certains navigateurs, elle n'associe pas votre adresse IP publique aux menaces et ne permet pas de contourner le blocage.",
-      "enable": "Activer la navigation sécurisée Google"
-    },
     "cryptojacking": {
       "name": "Minage de cryptomonnaies",
       "description": "Bloquez les domaines de minage de cryptomonnaies pour aider à prévenir le cryptojacking — l'utilisation non autorisée de vos appareils pour miner des cryptomonnaies.",
@@ -726,11 +720,6 @@
       "description": "Bloquez les domaines enregistrés par des acteurs malveillants ciblant les utilisateurs qui saisissent incorrectement une adresse web dans leur navigateur — par exemple gooogle.com au lieu de google.com.",
       "enable": "Bloquer le typosquattage"
     },
-    "dga": {
-      "name": "Algorithmes de génération de noms de domaine",
-      "description": "Bloquez les domaines générés par des algorithmes de génération de noms de domaine (DGA) et utilisés par diverses familles de logiciels malveillants comme points de rendez-vous avec leurs serveurs de commande et de contrôle.",
-      "enable": "Bloquer les domaines DGA"
-    },
     "nrd": {
       "name": "Domaines nouvellement enregistrés",
       "description": "Bloquez les domaines enregistrés il y a moins de 30 jours. Ces domaines sont connus pour être privilégiés par les acteurs malveillants pour lancer des campagnes malveillantes.",
@@ -746,20 +735,6 @@
       "name": "Domaines parqués",
       "description": "Les domaines parqués sont des sites web à une seule page, souvent remplis de publicités et dépourvus de toute valeur. Leur monétisation peut exposer les visiteurs à des escroqueries, à des pages de phishing et à des téléchargements malveillants par le biais de réseaux publicitaires et de redirections.",
       "enable": "Bloquer les domaines parqués"
-    },
-    "tld": {
-      "name": "Domaines de premier niveau (TLD)",
-      "description": "Bloquez tous les domaines et sous-domaines appartenant à des domaines de premier niveau (TLD) spécifiques.",
-      "add": "Ajouter un domaine de premier niveau",
-      "sections": {
-        "spamhaus": "Domaines de premier niveau les plus utilisés à des fins abusives (Spamhaus)",
-        "all": "Tous les domaines de premier niveau"
-      }
-    },
-    "csam": {
-      "name": "Contenus d'abus sexuels sur mineurs (CSAM)",
-      "description": "Bloquez les domaines hébergeant des contenus d'abus sexuels sur mineurs avec l'aide de Projet Arachnid, géré par le Centre canadien de protection de l'enfance. Aucune information n'est transmise à Projet Arachnid lorsqu'un domaine est bloqué.",
-      "enable": "Bloquer les contenus d'abus sexuels sur mineurs"
     },
     "newlyActiveDomains": {
       "name": "Domaines nouvellement actifs",
@@ -827,8 +802,7 @@
       "updated": "Mise à jour <1></1>",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "Liste de blocage des publicités et des traqueurs par NextDNS",
-          "description": "Une liste de blocage complète pour bloquer les publicités et les traqueurs dans tous les pays. C'est la liste de blocage recommandée pour démarrer."
+          "name": "Liste de blocage des publicités et des traqueurs par NextDNS"
         }
       },
       "sortBy": {
@@ -1005,7 +979,6 @@
       "required": "Saisissez un nom de domaine.",
       "ip": "Saisissez un nom de domaine et non une adresse IP.",
       "invalid": "Saisissez un nom de domaine valide.",
-      "tld": "Il semble que vous essayiez de bloquer un domaine de premier niveau (TLD) entier. Utilisez la fonctionnalité « Domaines de premier niveau (TLD) » de la section Sécurité.",
       "exists": "Ce nom de domaine a déjà été ajouté."
     },
     "empty": "Aucun domaine pour l'instant.",
@@ -1393,6 +1366,11 @@
       "confirm": {
         "text": "Voulez-vous vraiment quitter <1>{{name}}</1> ? Cette action est irréversible."
       }
+    },
+    "csam": {
+      "name": "Contenus d'abus sexuels sur mineurs (CSAM)",
+      "description": "Bloquez les domaines hébergeant des contenus d'abus sexuels sur mineurs avec l'aide de Projet Arachnid, géré par le Centre canadien de protection de l'enfance. Aucune information n'est transmise à Projet Arachnid lorsqu'un domaine est bloqué.",
+      "enable": "Bloquer les contenus d'abus sexuels sur mineurs"
     }
   }
 }

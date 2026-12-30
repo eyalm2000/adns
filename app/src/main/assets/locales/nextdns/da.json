@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "beta",
     "cancel": "Annullér",
     "add": "Tilføj",
     "save": "Gem",
@@ -680,11 +679,6 @@
       "description": "Bloker millioner af trusler opdaget af vores AI teknologi — en propriatær AI motor designet fra bunden til DNS med hundredvis af signaler, terabytes af trænings data og beslutninger i realtid.",
       "enable": "Aktiver AI-Drevet trusselsregistrering"
     },
-    "googleSafeBrowsing": {
-      "name": "Googles sikre browsing",
-      "description": "Bloker malware og phishing-domæner ved hjælp af Google Safe Browsing - en teknologi, der undersøger milliarder af webadresser om dagen på udkig efter usikre websteder. I modsætning til den version, der er integreret i nogle browsere, knytter dette ikke din offentlige IP-adresse til trusler og tillader ikke at omgå blokken.",
-      "enable": "Aktivér $t(security.googleSafeBrowsing.name)"
-    },
     "cryptojacking": {
       "name": "Cryptojacking-beskyttelse",
       "description": "Undgå uautoriseret brug af dine enheder til at udvinde kryptovaluta.",
@@ -705,11 +699,6 @@
       "description": "Bloker domæner, der er registreret af ondsindede aktører, der er målrettet mod brugere, der forkert skriver en webadresse i deres browser - f.eks. gooogle.com i stedet for google.com.",
       "enable": "Aktivér $t(security.typosquatting.name)"
     },
-    "dga": {
-      "name": "Domain Generation Algorithms (DGA) -beskyttelse",
-      "description": "Bloker domæner genereret af Domain Generation Algorithms (DGA'er) set i forskellige familier af malware, der kan bruges som rendezvous-punkter med deres kommando- og kontrolservere.",
-      "enable": "Aktivér DGA-beskyttelse"
-    },
     "nrd": {
       "name": "Blokér nyregistrerede domæner (NRD'er)",
       "description": "Bloker domæner registreret for mindre end 30 dage siden. Disse domæner er kendt for at være begunstiget af trusselaktører til at starte ondsindede kampagner.",
@@ -725,20 +714,6 @@
       "name": "Blokér parkerede domæner",
       "description": "Parkerede domæner er hjemmesider med en side, der ofte er fyldt med annoncer og uden værdi. Monetisering af parkeret domæne kan undertiden blandes med mistænkelig praksis og ondsindet indhold.",
       "enable": "Blokér parkerede domæner"
-    },
-    "tld": {
-      "name": "Blokér topdomæner (TLD'er)",
-      "description": "Blokér alle domæner og underdomæner, der tilhører specifikke TLD'er.",
-      "add": "Tilføj en TLD",
-      "sections": {
-        "spamhaus": "Spamhaus mest misbrugte topdomæner",
-        "all": "Alle topdomæner"
-      }
-    },
-    "csam": {
-      "name": "Blokér materiale til seksuelt misbrug af børn",
-      "description": "Blokér domæner, der er vært for materiale til seksuelt misbrug af børn ved hjælp af Project Arachnid, der drives af Canadian Center for Child Protection. Ingen oplysninger transmitteres tilbage til Project Arachnid, når et domæne er blokeret.",
-      "enable": "$t(security.csam.name)"
     }
   },
   "privacy": {
@@ -749,8 +724,7 @@
       "updated": "Opdateret <1>{{ago}}</1>",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "NextDNS Blokeringsliste for annoncer og trackere",
-          "description": "En omfattende blokeringsliste til blokering af annoncer og trackere i alle lande. Dette er den anbefalede blokeringsliste."
+          "name": "NextDNS Blokeringsliste for annoncer og trackere"
         }
       },
       "sortBy": {
@@ -927,7 +901,6 @@
       "required": "Indtast et domæne.",
       "ip": "Indtast et domæne, ikke en IP-adresse.",
       "invalid": "Indtast venligst et gyldigt domæne.",
-      "tld": "Det ser ud til, at du prøver at blokere en hel TLD, brug venligst funktionen Block TLDs i sektionen Sikkerhed.",
       "exists": "Dette domæne er allerede tilføjet."
     },
     "empty": "Ingen domæner endnu.",
@@ -1305,6 +1278,11 @@
       "confirm": {
         "text": "Er du sikker på, at du vil forlade <1>{{name}}</1>? Denne handling kan ikke fortrydes."
       }
+    },
+    "csam": {
+      "name": "Blokér materiale til seksuelt misbrug af børn",
+      "description": "Blokér domæner, der er vært for materiale til seksuelt misbrug af børn ved hjælp af Project Arachnid, der drives af Canadian Center for Child Protection. Ingen oplysninger transmitteres tilbage til Project Arachnid, når et domæne er blokeret.",
+      "enable": "$t(security.csam.name)"
     }
   }
 }

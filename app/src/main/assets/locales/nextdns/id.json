@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "beta",
     "cancel": "Batal",
     "add": "Tambah",
     "save": "Simpan",
@@ -702,11 +701,6 @@
       "description": "Blokir jutaan ancaman yang terdeteksi oleh teknologi AI kami — mesin AI milik kami yang dirancang dari awal khusus untuk DNS dengan ratusan sinyal, terabita data pelatihan, dan pengambilan keputusan secara real time. Mencakup homograf IDN, typosquatting, combosquatting, domain DGA, penyamaran merek, pencurian kredensial, penyebaran malware, dan situs web umpan yang digunakan untuk menyembunyikan infrastruktur berbahaya.",
       "enable": "Aktifkan Deteksi Ancaman Berbasis AI"
     },
-    "googleSafeBrowsing": {
-      "name": "Google Safe Browsing",
-      "description": "Blokir domain malware dan phishing menggunakan Google Safe Browsing — teknologi yang memeriksa miliaran URL setiap hari untuk mencari situs web yang tidak aman. Berbeda dengan versi yang terintegrasi dalam beberapa peramban, fitur ini tidak mengaitkan alamat IP publik Anda dengan ancaman dan tidak mengizinkan pemblokiran dilewati.",
-      "enable": "Aktifkan Google Safe Browsing"
-    },
     "cryptojacking": {
       "name": "Penambangan Mata Uang Kripto",
       "description": "Blokir domain penambangan mata uang kripto untuk membantu mencegah cryptojacking—penggunaan perangkat Anda tanpa izin untuk menambang mata uang kripto.",
@@ -727,11 +721,6 @@
       "description": "Blokir domain yang didaftarkan oleh pelaku kejahatan untuk menargetkan pengguna yang salah mengetik alamat situs web di peramban — misalnya, gooogle.com alih-alih google.com.",
       "enable": "Blokir Typosquatting"
     },
-    "dga": {
-      "name": "Algoritma Pembuatan Domain",
-      "description": "Blokir domain yang dihasilkan oleh Domain Generation Algorithms (DGA) dan digunakan oleh berbagai keluarga malware sebagai titik penghubung ke server command-and-control mereka.",
-      "enable": "Blokir Domain DGA"
-    },
     "nrd": {
       "name": "Domain Baru Terdaftar",
       "description": "Blokir domain yang terdaftar kurang dari 30 hari yang lalu. Domain tersebut diketahui disukai oleh pelaku ancaman untuk meluncurkan kampanye jahat.",
@@ -747,20 +736,6 @@
       "name": "Domain Parkir",
       "description": "Domain parkir adalah situs web satu halaman yang sering kali dipenuhi iklan dan tidak memberikan manfaat apa pun. Monetisasi domain parkir dapat membuat pengunjung terpapar penipuan, halaman phishing, dan unduhan berbahaya melalui jaringan periklanan dan pengalihan.",
       "enable": "Blokir Domain Terparkir"
-    },
-    "tld": {
-      "name": "Domain Tingkat Atas (TLD)",
-      "description": "Blokir semua domain dan subdomain milik TLD tertentu.",
-      "add": "Tambah TLD",
-      "sections": {
-        "spamhaus": "Spamhaus TLD yang Paling Banyak Disalahgunakan",
-        "all": "Semua TLD"
-      }
-    },
-    "csam": {
-      "name": "Materi Pelecehan Seksual terhadap Anak (CSAM)",
-      "description": "Blokir domain yang menghosting materi pelecehan seksual terhadap anak dengan bantuan Project Arachnid, yang dioperasikan oleh Pusat Perlindungan Anak Kanada. Tidak ada informasi yang dikirim kembali ke Project Arachnid ketika domain diblokir.",
-      "enable": "Blokir Materi Pelecehan Seksual Anak"
     },
     "newlyActiveDomains": {
       "name": "Domain yang Baru Aktif",
@@ -826,8 +801,7 @@
       "updated": "Diperbarui <1></1>",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "Daftar Blokir Iklan & Pelacak NextDNS",
-          "description": "Daftar blokir komprehensif untuk memblokir iklan & pelacak di semua negara. Ini adalah daftar blokir pemula yang direkomendasikan."
+          "name": "Daftar Blokir Iklan & Pelacak NextDNS"
         }
       },
       "sortBy": {
@@ -1027,7 +1001,6 @@
       "required": "Masukkan domain.",
       "ip": "Masukkan domain, bukan alamat IP.",
       "invalid": "Masukkan domain yang valid.",
-      "tld": "Sepertinya Anda mencoba memblokir seluruh TLD. Gunakan fitur Domain Tingkat Atas (TLD) di bagian Keamanan.",
       "exists": "Domain ini sudah ditambahkan."
     },
     "empty": "Belum ada domain.",
@@ -1415,6 +1388,11 @@
       "name": "Lewati Verifikasi Usia",
       "description": "Lewati secara otomatis pemeriksaan verifikasi usia yang digunakan oleh situs web tertentu, seperti situs konten dewasa, untuk memverifikasi usia pengunjung sebelum mengizinkan akses.",
       "acknowledgment": "Dengan mengaktifkan fitur ini, Anda menyatakan bahwa usia Anda telah memenuhi batas minimum yang ditetapkan secara hukum untuk mengakses konten tersebut."
+    },
+    "csam": {
+      "name": "Materi Pelecehan Seksual terhadap Anak (CSAM)",
+      "description": "Blokir domain yang menghosting materi pelecehan seksual terhadap anak dengan bantuan Project Arachnid, yang dioperasikan oleh Pusat Perlindungan Anak Kanada. Tidak ada informasi yang dikirim kembali ke Project Arachnid ketika domain diblokir.",
+      "enable": "Blokir Materi Pelecehan Seksual Anak"
     }
   }
 }

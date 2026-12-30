@@ -59,33 +59,7 @@ class NextDnsResourceSortingTest {
     }
 
     @Test
-    fun `tlds group abused names first and sort each group`() {
-        val ordered = orderResourceItems(
-            listOf(
-                NextDnsResourceItem("zip", ".zip", spamhausRank = 2),
-                NextDnsResourceItem("aaa", ".aaa"),
-                NextDnsResourceItem("bar", ".bar", spamhausRank = 10),
-            ),
-            "tlds",
-        )
-
-        assertEquals(listOf("bar", "zip", "aaa"), ordered.map { it.id })
-        assertTrue(ordered.take(2).all { it.spamhausRank > 0 })
-        assertEquals(0, ordered.last().spamhausRank)
-    }
-
-    @Test
-    fun `server metadata is retained for tlds and blocklists`() {
-        val tlds = mapServerResourceItems(
-            "tlds",
-            JsonParser.parseString(
-                """[{"id":"work","spamhaus":10},{"id":"xn--nqv7f","spamhaus":1},{"id":"aaa","spamhaus":0}]"""
-            ).asJsonArray,
-        )
-        assertEquals(10, tlds.first().spamhausRank)
-        assertEquals(".机构", tlds[1].name)
-        assertEquals(0, tlds.last().spamhausRank)
-
+    fun `server metadata is retained for blocklists`() {
         val blocklist = mapServerResourceItems(
             "blocklists",
             JsonParser.parseString(

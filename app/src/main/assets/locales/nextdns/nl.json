@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "bèta",
     "preview": "Vroege toegang",
     "cancel": "Annuleren",
     "add": "Toevoegen",
@@ -701,11 +700,6 @@
       "description": "Blokkeer miljoenen bedreigingen die worden gedetecteerd door onze AI-technologie — een eigen AI-engine die van de grond af aan is ontworpen voor DNS, met honderden signalen, terabytes aan trainingsgegevens en besluitvorming in realtime. Omvat IDN-homografen, typosquatting, combosquatting, DGA-domeinen, merkimitatie, het buitmaken van inloggegevens, de verspreiding van malware en dekmantelwebsites die worden gebruikt om kwaadaardige infrastructuur te verbergen.",
       "enable": "Schakel AI-gestuurde bedreigingsdetectie in"
     },
-    "googleSafeBrowsing": {
-      "name": "Google Safe Browsing",
-      "description": "Blokkeer malware- en phishingdomeinen met Google Safe Browsing — een technologie die miljarden URL's per dag onderzoekt op zoek naar onveilige websites. In tegenstelling tot de versie die in sommige browsers is geïntegreerd, koppelt dit je openbare IP-adres niet aan de bedreigingen en staat dit het omzeilen van de blokkering niet toe.",
-      "enable": "Schakel Google Safe Browsing in"
-    },
     "cryptojacking": {
       "name": "Minen van cryptovaluta",
       "description": "Blokkeer domeinen voor het minen van cryptovaluta om cryptojacking te helpen voorkomen — het ongeautoriseerde gebruik van je apparaten om cryptovaluta te minen.",
@@ -726,11 +720,6 @@
       "description": "Blokkeer domeinen die kwaadwillenden registreren om gebruikers te misleiden die een websiteadres verkeerd in hun browser typen — bijvoorbeeld gooogle.com in plaats van google.com.",
       "enable": "Blokkeer typosquatting"
     },
-    "dga": {
-      "name": "Domeingeneratiealgoritmen",
-      "description": "Blokkeer domeinen die door domeingeneratiealgoritmen (DGA's) worden gegenereerd en door verschillende malwarefamilies worden gebruikt als contactpunten met hun command-and-controlservers.",
-      "enable": "Blokkeer DGA-domeinen"
-    },
     "nrd": {
       "name": "Nieuw geregistreerde domeinen",
       "description": "Blokkeer domeinen die minder dan 30 dagen geleden zijn geregistreerd. Kwaadwillenden gebruiken deze domeinen bij voorkeur om kwaadaardige campagnes te starten.",
@@ -746,20 +735,6 @@
       "name": "Geparkeerde domeinen",
       "description": "Geparkeerde domeinen zijn websites van één pagina, vaak vol advertenties en zonder enige waarde. De monetisatie van geparkeerde domeinen kan bezoekers via advertentienetwerken en omleidingen blootstellen aan oplichting, phishingpagina's en schadelijke downloads.",
       "enable": "Blokkeer geparkeerde domeinen"
-    },
-    "tld": {
-      "name": "Topleveldomeinen (TLD's)",
-      "description": "Blokkeer alle domeinen en subdomeinen die tot specifieke TLD's behoren.",
-      "add": "TLD toevoegen",
-      "sections": {
-        "spamhaus": "Spamhaus' meest misbruikte TLD's",
-        "all": "Alle TLD's"
-      }
-    },
-    "csam": {
-      "name": "Materiaal van seksueel kindermisbruik (CSAM)",
-      "description": "Blokkeer domeinen die materiaal van seksueel kindermisbruik hosten met de hulp van Project Arachnid, beheerd door het Canadian Centre for Child Protection. Er wordt geen informatie teruggestuurd naar Project Arachnid wanneer een domein wordt geblokkeerd.",
-      "enable": "Blokkeer materiaal van seksueel kindermisbruik"
     },
     "newlyActiveDomains": {
       "name": "Nieuw actieve domeinen",
@@ -827,8 +802,7 @@
       "updated": "Bijgewerkt <1></1>",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "NextDNS-filterlijst voor advertenties en trackers",
-          "description": "Een uitgebreide filterlijst om advertenties en trackers in alle landen te blokkeren. Dit is de aanbevolen filterlijst om mee te beginnen."
+          "name": "NextDNS-filterlijst voor advertenties en trackers"
         }
       },
       "sortBy": {
@@ -1005,7 +979,6 @@
       "required": "Geef een domein op.",
       "ip": "Geef een domein op, geen IP-adres.",
       "invalid": "Geef een geldig domein op.",
-      "tld": "Het lijkt erop dat je een volledige TLD probeert te blokkeren. Gebruik de functie Topleveldomeinen (TLD's) in het gedeelte Beveiliging.",
       "exists": "Dit domein is al toegevoegd."
     },
     "empty": "Nog geen domeinen.",
@@ -1393,6 +1366,11 @@
       "confirm": {
         "text": "Weet je zeker dat je <1>{{name}}</1> wilt verlaten? Deze actie kan niet ongedaan worden gemaakt."
       }
+    },
+    "csam": {
+      "name": "Materiaal van seksueel kindermisbruik (CSAM)",
+      "description": "Blokkeer domeinen die materiaal van seksueel kindermisbruik hosten met de hulp van Project Arachnid, beheerd door het Canadian Centre for Child Protection. Er wordt geen informatie teruggestuurd naar Project Arachnid wanneer een domein wordt geblokkeerd.",
+      "enable": "Blokkeer materiaal van seksueel kindermisbruik"
     }
   }
 }

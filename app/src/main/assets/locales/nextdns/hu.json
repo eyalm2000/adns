@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "béta",
     "cancel": "Mégse",
     "add": "Hozzáadás",
     "save": "Mentés",
@@ -680,11 +679,6 @@
       "description": "Blokkolja a mesterséges intelligencia technológiánk által észlelt fenyegetések millióit – egy szabadalmaztatott mesterséges intelligencia, amelyet az alapoktól kezdve a DNS-hez terveztek, több száz jellel és terabájtnyi tanítási adattal és valós idejű döntéshozatallal.",
       "enable": "Az AI-vezérelt fenyegetésészlelés engedélyezése"
     },
-    "googleSafeBrowsing": {
-      "name": "Google Biztonságos Böngészés",
-      "description": "Blokkolja a rosszindulatú programokat és az adathalász domaineket a Google Biztonságos Böngészés segítségével - ez a technológia naponta több milliárd URL-t vizsgál meg, nem biztonságos webhelyeket keresve. Néhány böngészőben beágyazott verzióval ellentétben ez nem társítja a nyilvános IP-címet fenyegetésekhez, és nem teszi lehetővé a blokk megkerülését.",
-      "enable": "Engedélyezze a Google Biztonságos Böngészést"
-    },
     "cryptojacking": {
       "name": "Cryptojacking Protection",
       "description": "Akadályozza meg eszközei illetéktelen használatát a kriptopénz bányászatához.",
@@ -705,11 +699,6 @@
       "description": "Blokkolja a rosszindulatú szereplők által regisztrált domaineket, amelyek olyan felhasználókat céloznak meg, akik helytelenül írnak be egy webcímet a böngészőjükbe - pl. A google.hu helyett a google.com.",
       "enable": "Engedélyezze a gépírásvédelmet"
     },
-    "dga": {
-      "name": "Domain Generation Algorithms (DGA) védelem",
-      "description": "A tartományok generálásának algoritmusai (DGA) által generált domainek blokkolása a rosszindulatú programok különböző családjaiban, amelyek találkozási pontként használhatók a parancs- és vezérlőszervereikkel.",
-      "enable": "Engedélyezze a DGA védelmet"
-    },
     "nrd": {
       "name": "Újonnan regisztrált domainek (NRD) letiltása",
       "description": "30 nappal ezelőtt regisztrált domainek blokkolása. Ezeket a domaineket köztudottan a fenyegetés szereplői kedvelik rosszindulatú kampányok indítására.",
@@ -725,20 +714,6 @@
       "name": "Letiltja a parkolt domaineket",
       "description": "A parkolt domainek egyoldalas webhelyek, amelyek gyakran hirdetésekkel vannak terhelve, és semmilyen értéket nem tartalmaznak. A parkolt domainekkel történő bevételszerzés néha összekeveredhet gyanús gyakorlatokkal és rosszindulatú tartalommal.",
       "enable": "Letiltja a parkolt domaineket"
-    },
-    "tld": {
-      "name": "Felső szintű domainek (TLD) blokkolása",
-      "description": "Blokkoljon minden, meghatározott TLD-hez tartozó tartományt és aldomént.",
-      "add": "TLD hozzáadása",
-      "sections": {
-        "spamhaus": "Spamhaus Leggyakrabban használt TLD-k",
-        "all": "Minden TLD"
-      }
-    },
-    "csam": {
-      "name": "Letiltja a gyermekek szexuális bántalmazását",
-      "description": "A kanadai gyermekvédelmi központ által működtetett Arachnid projekt segítségével blokkolja a gyermekek szexuális zaklatásával foglalkozó anyagokat tároló domaineket. A domain blokkolásakor semmilyen információt nem továbbítanak a Project Arachnid programba.",
-      "enable": "Letiltja a gyermekek szexuális bántalmazását"
     }
   },
   "privacy": {
@@ -749,8 +724,7 @@
       "updated": "Frissítve <1>{{ago}}</1>",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "NextDNS hirdetések és nyomkövetők tiltólista",
-          "description": "Átfogó tiltólista a hirdetések és nyomkövetők blokkolásához minden országban. Ez az ajánlott indító blokkolási lista."
+          "name": "NextDNS hirdetések és nyomkövetők tiltólista"
         }
       },
       "sortBy": {
@@ -927,7 +901,6 @@
       "required": "Kérjük, adjon meg egy domaint.",
       "ip": "Kérjük, ne IP-címet, hanem egy domaint adjon meg.",
       "invalid": "Kérjük, adjon meg egy érvényes domaint.",
-      "tld": "Úgy tűnik, hogy egy teljes TLD-t próbál blokkolni, használja a TLD blokkolása funkciót a Biztonság részben.",
       "exists": "Ezt a domaint már hozzáadták."
     },
     "empty": "Még nincs domain.",
@@ -1305,6 +1278,11 @@
       "confirm": {
         "text": "Biztosan elhagyja a <1>{{name}}</1>-t ? Ez a művelet nem visszavonható!"
       }
+    },
+    "csam": {
+      "name": "Letiltja a gyermekek szexuális bántalmazását",
+      "description": "A kanadai gyermekvédelmi központ által működtetett Arachnid projekt segítségével blokkolja a gyermekek szexuális zaklatásával foglalkozó anyagokat tároló domaineket. A domain blokkolásakor semmilyen információt nem továbbítanak a Project Arachnid programba.",
+      "enable": "Letiltja a gyermekek szexuális bántalmazását"
     }
   }
 }

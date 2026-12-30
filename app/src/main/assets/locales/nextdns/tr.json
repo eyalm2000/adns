@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "beta",
     "preview": "Erken erişim",
     "cancel": "İptal",
     "add": "Ekle",
@@ -701,11 +700,6 @@
       "description": "Yapay zekâ teknolojimizle tespit edilen milyonlarca tehdidi engelleyin. Tescilli yapay zekâ motorumuz yüzlerce sinyal, terabaytlarca eğitim verisi ve gerçek zamanlı karar verme kabiliyetleriyle baştan sona DNS için tasarlandı. IDN homografları, typosquatting, combosquatting, DGA alan adları, marka taklidi, kimlik bilgisi toplama, kötü amaçlı yazılım dağıtımı ve kötü amaçlı altyapıyı gizlemek için kullanılan paravan web siteleri buna dahildir.",
       "enable": "Yapay zekâ destekli tehdit algılamayı etkinleştir"
     },
-    "googleSafeBrowsing": {
-      "name": "Google Güvenli Tarama",
-      "description": "Her gün milyarlarca URL'yi inceleyerek güvenli olmayan web sitelerini arayan Google Güvenli Tarama teknolojisiyle kötü amaçlı yazılım ve kimlik avı alan adlarını engelleyin. Bazı tarayıcılarda yerleşik olan sürümden farklı olarak bu özellik, genel IP adresinizi tehditlerle ilişkilendirmez ve engellemeyi aşmaya izin vermez.",
-      "enable": "Google Güvenli Tarama'yı etkinleştir"
-    },
     "cryptojacking": {
       "name": "Kripto para madenciliği",
       "description": "Kripto para madenciliği için kullanılan alan adlarını engelleyerek cryptojacking'i, yani cihazlarınızın kripto para madenciliği için yetkisiz kullanımını önlemeye yardımcı olun.",
@@ -726,11 +720,6 @@
       "description": "Tarayıcıya bir web sitesinin adresini yanlış yazan kullanıcıları hedeflemek için kötü niyetli kişiler tarafından kaydedilen alan adlarını engelleyin — örneğin google.com yerine gooogle.com.",
       "enable": "Typosquatting'i engelle"
     },
-    "dga": {
-      "name": "Alan adı oluşturma algoritmaları",
-      "description": "Alan adı oluşturma algoritmaları (DGA) tarafından oluşturulan ve çeşitli kötü amaçlı yazılım aileleri tarafından komuta ve kontrol sunucularıyla iletişim kurmak için buluşma noktası olarak kullanılan alan adlarını engelleyin.",
-      "enable": "DGA alan adlarını engelle"
-    },
     "nrd": {
       "name": "Yeni kaydedilmiş alan adları",
       "description": "30 günden daha kısa süre önce kaydedilen alan adlarını engelleyin. Bu alan adlarının tehdit aktörleri tarafından kötü amaçlı kampanyalar başlatmak için tercih edildiği bilinmektedir.",
@@ -746,20 +735,6 @@
       "name": "Park edilmiş alan adları",
       "description": "Park edilmiş alan adları, genellikle reklamlarla dolu ve hiçbir değeri olmayan tek sayfalık web siteleridir. Park edilmiş alan adlarından gelir elde etme yöntemleri, reklam ağları ve yönlendirmeler aracılığıyla ziyaretçileri dolandırıcılıklara, kimlik avı sayfalarına ve kötü amaçlı dosya indirmelerine maruz bırakabilir.",
       "enable": "Park edilmiş alan adlarını engelle"
-    },
-    "tld": {
-      "name": "Üst seviye alan adları (TLD)",
-      "description": "Belirli TLD'lere ait tüm alan adlarını ve alt alan adlarını engelleyin.",
-      "add": "TLD ekle",
-      "sections": {
-        "spamhaus": "Spamhaus'a göre en çok kötüye kullanılan TLD'ler",
-        "all": "Tüm TLD'ler"
-      }
-    },
-    "csam": {
-      "name": "Çocukların cinsel istismarına ilişkin materyaller (CSAM)",
-      "description": "Canadian Centre for Child Protection tarafından işletilen Project Arachnid'in yardımıyla çocukların cinsel istismarına ilişkin materyaller barındıran alan adlarını engelleyin. Bir alan adı engellendiğinde Project Arachnid'e hiçbir bilgi iletilmez.",
-      "enable": "Çocukların cinsel istismarına ilişkin materyalleri engelle"
     },
     "newlyActiveDomains": {
       "name": "Yeni etkin alan adları",
@@ -827,8 +802,7 @@
       "updated": "<1></1> güncellendi",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "NextDNS Reklam ve İzleyici Engelleme Listesi",
-          "description": "Tüm ülkelerde reklamları ve izleyicileri engellemek için kapsamlı bir engelleme listesi. Bu, başlangıç için önerilen engelleme listesidir."
+          "name": "NextDNS Reklam ve İzleyici Engelleme Listesi"
         }
       },
       "sortBy": {
@@ -1005,7 +979,6 @@
       "required": "Bir alan adı girin.",
       "ip": "Bir IP adresi değil, bir alan adı girin.",
       "invalid": "Geçerli bir alan adı girin.",
-      "tld": "Görünüşe göre bir TLD'nin tamamını engellemeye çalışıyorsunuz. Lütfen Güvenlik bölümündeki Üst seviye alan adları (TLD) özelliğini kullanın.",
       "exists": "Bu alan adı zaten ekli."
     },
     "empty": "Henüz alan adı yok.",
@@ -1393,6 +1366,11 @@
       "confirm": {
         "text": "<1>{{name}}</1> profilinden ayrılmak istediğinizden emin misiniz? Bu işlem geri alınamaz."
       }
+    },
+    "csam": {
+      "name": "Çocukların cinsel istismarına ilişkin materyaller (CSAM)",
+      "description": "Canadian Centre for Child Protection tarafından işletilen Project Arachnid'in yardımıyla çocukların cinsel istismarına ilişkin materyaller barındıran alan adlarını engelleyin. Bir alan adı engellendiğinde Project Arachnid'e hiçbir bilgi iletilmez.",
+      "enable": "Çocukların cinsel istismarına ilişkin materyalleri engelle"
     }
   }
 }

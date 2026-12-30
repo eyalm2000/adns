@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "beeta",
     "cancel": "Tühista",
     "add": "Lisa",
     "save": "Salvesta",
@@ -680,11 +679,6 @@
       "description": "Blokeeri miljoneid ohte meie poolt tuvastatud AI tehnoloogia - varaline AI maapinnast konstrueeritud mootor \neest DNS sadade signaalidega terabaiti treeningandmeid ja reaalajas otsuste langetamist.",
       "enable": "Luba AI-Sõidetud Ohu tuvastamine"
     },
-    "googleSafeBrowsing": {
-      "name": "Google'i ohutu sirvimine",
-      "description": "Blokeerige pahavara ja andmepüügidomeenid Google'i turvalise sirvimise abil - tehnoloogia, mis uurib päevas miljardeid URL-e, otsides ohtlikke veebisaite. Erinevalt mõnes brauseris manustatud versioonist ei seota see teie avalikku IP-aadressi ohtudega ega võimalda blokeerimisest mööda minna.",
-      "enable": "Luba $t(security.googleSafeBrowsing.name)"
-    },
     "cryptojacking": {
       "name": "Krüptojacking kaitse",
       "description": "Vältige oma seadmete loata kasutamist krüptoraha kaevandamiseks.",
@@ -705,11 +699,6 @@
       "description": "Blokeerib pahatahtlike inimeste registreeritud domeene, mis sihivad kasutajaid, kes sisestavad kogemata vale veebisaidi aadressi - nt google.com asemel gooogle.com.",
       "enable": "Lülita Kirjavigade vastane kaitse sisse"
     },
-    "dga": {
-      "name": "Domeeni genereerimise algoritmide (DGA) kaitse",
-      "description": "Blokeerib Domeenide genereerimise algoritmide (DGA) poolt genereeritud domeene, mida näeb erinevates pahavara perekondades ja mida saab kasutada nende käsu- ja juhtserveritena.",
-      "enable": "Lülita DGA kaitse sisse"
-    },
     "nrd": {
       "name": "Värskelt registreeritud domeenide (NRD) blokeerimine",
       "description": "Blokeerib vähem kui 30 päeva tagasi registreeritud domeene. Reeglina eelistavad küberrünnakuid tegevad inimesed just neid domeene pahatahtlike kampaaniate käivitamiseks ära kasutada.",
@@ -725,20 +714,6 @@
       "name": "Pargitud domeenide blokeerimine",
       "description": "Pargitud domeenid on ühe lehega veebisaidid, mis on sageli reklaamidega koormatud ja millel puudub igasugune väärtus või otstarve. Pargitud domeeniga raha tegemine võib mõnikord seostuda kahtlaste tavade ja pahatahtliku sisuga.",
       "enable": "Blokeeri Pargitud domeenid"
-    },
-    "tld": {
-      "name": "Blokeeri tippdomeenid (TLD)",
-      "description": "Blokeerib kõik konkreetsetele TLD-le kuuluvad domeenid ja alamdomeenid.",
-      "add": "TLD lisamine",
-      "sections": {
-        "spamhaus": "Spamhous'i poolt kirja pandud TLD-d",
-        "all": "Kõik TLD-d"
-      }
-    },
-    "csam": {
-      "name": "Blokeeri laste seksuaalse väärkohtlemise materjale",
-      "description": "Blokeerib lapse seksuaalse väärkohtlemise materjale majutavad domeenid Kanada lastekaitsekeskuse hallatava Project Arachnid abil. Domeeni blokeerimise korral ei edastata teavet Project Arachnidile.",
-      "enable": "Blokeeri laste seksuaalse väärkohtlemise materjale"
     }
   },
   "privacy": {
@@ -749,8 +724,7 @@
       "updated": "Värskendatud <1>{{ago}}</1>",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "NextDNS-i Reklaamide ja jälitajate vastane blokeerimisloend",
-          "description": "Põhjalik blokeerimisloend reklaamide ja jälitajate blokeerimiseks kõikides riikides. See on soovitatav blokeerimisloend."
+          "name": "NextDNS-i Reklaamide ja jälitajate vastane blokeerimisloend"
         }
       },
       "sortBy": {
@@ -927,7 +901,6 @@
       "required": "Sisesta domeen.",
       "ip": "Palun sisesta domeen, mitte IP-aadress.",
       "invalid": "Palun kontrolli domeeni vormingut.",
-      "tld": "Näib, et proovite blokeerida tervet TLD-d. Palun kasutage jaotises Turvalisus Blokeeri TLD-sid.",
       "exists": "See domeen on juba lisatud."
     },
     "empty": "Domeenid puuduvad.",
@@ -1305,6 +1278,11 @@
       "confirm": {
         "text": "Kas soovite kindlasti <1>{{name}}</1> lahkuda? Seda toimingut ei saa tagasi võtta."
       }
+    },
+    "csam": {
+      "name": "Blokeeri laste seksuaalse väärkohtlemise materjale",
+      "description": "Blokeerib lapse seksuaalse väärkohtlemise materjale majutavad domeenid Kanada lastekaitsekeskuse hallatava Project Arachnid abil. Domeeni blokeerimise korral ei edastata teavet Project Arachnidile.",
+      "enable": "Blokeeri laste seksuaalse väärkohtlemise materjale"
     }
   }
 }

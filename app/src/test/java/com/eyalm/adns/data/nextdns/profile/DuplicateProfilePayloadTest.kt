@@ -58,8 +58,7 @@ class DuplicateProfilePayloadTest {
         val payload = detail.toDuplicateProfilePayload("  Copy of profile  ")
 
         assertEquals("Copy of profile", payload["name"].asString)
-        assertEquals("review", payload["security"].asJsonObject["tlds"].asJsonArray[0].asJsonObject["id"].asString)
-        assertFalse(payload["security"].asJsonObject["tlds"].asJsonArray[0].asJsonObject.has("name"))
+        assertFalse(payload["security"].asJsonObject.has("tlds"))
 
         val blocklist = payload["privacy"].asJsonObject["blocklists"].asJsonArray[0].asJsonObject
         assertEquals("goodbye-ads", blocklist["id"].asString)

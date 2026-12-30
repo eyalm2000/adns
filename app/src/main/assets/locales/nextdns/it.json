@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "beta",
     "preview": "Accesso anticipato",
     "cancel": "Annulla",
     "add": "Aggiungi",
@@ -702,11 +701,6 @@
       "description": "Blocca milioni di minacce rilevate dalla nostra tecnologia di intelligenza artificiale, un motore proprietario progettato da zero per il DNS, con centinaia di segnali, terabyte di dati di addestramento e decisioni in tempo reale. Include omografi IDN, typosquatting, combosquatting, domini DGA, impersonificazione di marchi, furto di credenziali, distribuzione di malware e siti web di facciata usati per nascondere infrastrutture dannose.",
       "enable": "Abilita il rilevamento delle minacce basato sull'intelligenza artificiale"
     },
-    "googleSafeBrowsing": {
-      "name": "Navigazione sicura di Google",
-      "description": "Blocca i domini che distribuiscono malware o vengono usati per il phishing con la Navigazione sicura di Google, una tecnologia che esamina miliardi di URL al giorno alla ricerca di siti web non sicuri. A differenza della versione integrata in alcuni browser, questa non associa il tuo indirizzo IP pubblico alle minacce e non consente di aggirare il blocco.",
-      "enable": "Abilita la Navigazione sicura di Google"
-    },
     "cryptojacking": {
       "name": "Mining di criptovalute",
       "description": "Blocca i domini di mining di criptovalute per aiutare a prevenire il cryptojacking: l'uso non autorizzato dei tuoi dispositivi per minare criptovalute.",
@@ -727,11 +721,6 @@
       "description": "Blocca i domini registrati da malintenzionati che prendono di mira gli utenti che digitano in modo errato l'indirizzo di un sito web nel browser — ad esempio gooogle.com anziché google.com.",
       "enable": "Blocca il typosquatting"
     },
-    "dga": {
-      "name": "Algoritmi di generazione di domini",
-      "description": "Blocca i domini generati da algoritmi di generazione di domini (DGA) e utilizzati da varie famiglie di malware come punti di incontro con i propri server di comando e controllo.",
-      "enable": "Blocca i domini DGA"
-    },
     "nrd": {
       "name": "Domini appena registrati",
       "description": "Blocca i domini registrati meno di 30 giorni fa. Questi domini sono noti per essere tra i preferiti dai malintenzionati per lanciare campagne dannose.",
@@ -747,20 +736,6 @@
       "name": "Domini parcheggiati",
       "description": "I domini parcheggiati sono siti web di una sola pagina, spesso pieni di annunci e privi di valore. La monetizzazione dei domini parcheggiati può esporre i visitatori a truffe, pagine di phishing e download dannosi attraverso reti pubblicitarie e reindirizzamenti.",
       "enable": "Blocca i domini parcheggiati"
-    },
-    "tld": {
-      "name": "Domini di primo livello (TLD)",
-      "description": "Blocca tutti i domini e sottodomini appartenenti a TLD specifici.",
-      "add": "Aggiungi un TLD",
-      "sections": {
-        "spamhaus": "TLD più abusati secondo Spamhaus",
-        "all": "Tutti i TLD"
-      }
-    },
-    "csam": {
-      "name": "Materiale di abuso sessuale su minori (CSAM)",
-      "description": "Blocca i domini che ospitano materiale di abuso sessuale su minori con l'aiuto di Project Arachnid, gestito dal Canadian Centre for Child Protection. Quando un dominio viene bloccato, nessuna informazione viene trasmessa a Project Arachnid.",
-      "enable": "Blocca il materiale di abuso sessuale su minori"
     },
     "newlyActiveDomains": {
       "name": "Domini attivi da poco",
@@ -828,8 +803,7 @@
       "updated": "Aggiornato <1></1>",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "Lista di blocco NextDNS per annunci e tracker",
-          "description": "Una lista completa per bloccare annunci e tracker in tutti i paesi. Questa è la lista iniziale consigliata."
+          "name": "Lista di blocco NextDNS per annunci e tracker"
         }
       },
       "sortBy": {
@@ -1027,7 +1001,6 @@
       "required": "Inserisci un dominio.",
       "ip": "Inserisci un dominio, non un indirizzo IP.",
       "invalid": "Inserisci un dominio valido.",
-      "tld": "Sembra che tu stia tentando di bloccare un intero TLD. Utilizza la funzione Domini di primo livello (TLD) nella sezione Sicurezza.",
       "exists": "Questo dominio è già stato aggiunto."
     },
     "empty": "Ancora nessun dominio.",
@@ -1415,6 +1388,11 @@
       "confirm": {
         "text": "Vuoi davvero abbandonare <1>{{name}}</1>? Questa azione non può essere annullata."
       }
+    },
+    "csam": {
+      "name": "Materiale di abuso sessuale su minori (CSAM)",
+      "description": "Blocca i domini che ospitano materiale di abuso sessuale su minori con l'aiuto di Project Arachnid, gestito dal Canadian Centre for Child Protection. Quando un dominio viene bloccato, nessuna informazione viene trasmessa a Project Arachnid.",
+      "enable": "Blocca il materiale di abuso sessuale su minori"
     }
   }
 }

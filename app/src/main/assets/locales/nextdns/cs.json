@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "beta",
     "cancel": "Zrušit",
     "add": "Přidat",
     "save": "Uložit",
@@ -680,11 +679,6 @@
       "description": "Blokujte miliony hrozeb detekovaných naší technologií umělé inteligence - vlastním systémem umělé inteligence navrženým od základu pro DNS se stovkami signálů, terabajty tréninkových dat a rozhodováním v reálném čase.",
       "enable": "Povolte detekci hrozeb řízenou AI"
     },
-    "googleSafeBrowsing": {
-      "name": "Bezpečné prohlížení Google",
-      "description": "Blokujte malwarové a phishingové domény pomocí Bezpečného prohlížení Google - technologie, která denně zkoumá miliardy adres URL a hledá nebezpečné webové stránky. Na rozdíl od verze zabudované v některých prohlížečích se nepřidružuje vaše veřejná IP adresa k hrozbám a neumožňuje blokování obejít.",
-      "enable": "Povolit Bezpečné prohlížení Google"
-    },
     "cryptojacking": {
       "name": "Ochrana proti cryptojackingu",
       "description": "Zabraňte neoprávněnému použití vašich zařízení k těžbě kryptoměn.",
@@ -705,11 +699,6 @@
       "description": "Blokujte domény registrované škodlivými aktéry, kteří cílí na uživatele, kteří do svého prohlížeče nesprávně zadají adresu webových stránek - např. Gooogle.com místo google.com.",
       "enable": "Povolit ochranu před překlepy"
     },
-    "dga": {
-      "name": "Ochrana před algoritmy pro generování domén (DGA)",
-      "description": "Blokujte domény generované algoritmy generování domén (DGA) přítomné v různých rodinách malwaru, které lze s jejich C&C servery použít jako body setkání.",
-      "enable": "Povolit ochranu proti DGA"
-    },
     "nrd": {
       "name": "Blokovat nově registrované domény (NRD)",
       "description": "Blokovat domény registrované před méně než 30 dny. Je známo, že tyto domény zvýhodňují aktéry při zahájení škodlivých kampaní.",
@@ -725,20 +714,6 @@
       "name": "Blokovat zaparkované domény",
       "description": "Parkované domény jsou jednostránkové weby, které jsou často nabité reklamami a nemají žádnou hodnotu. Monetizace zaparkovaných domén se někdy může mísit s podezřelými praktikami a škodlivým obsahem.",
       "enable": "Blokovat zaparkované domény"
-    },
-    "tld": {
-      "name": "Blokovat domény nejvyšší úrovně (TLD)",
-      "description": "Blokujte všechny domény a subdomény patřící konkrétním TLD.",
-      "add": "Přidat TLD",
-      "sections": {
-        "spamhaus": "Spamhaus Nejvíce Zneužívané TLD",
-        "all": "Všechny TLD"
-      }
-    },
-    "csam": {
-      "name": "Blokovat materiál pro sexuální zneužívání dětí",
-      "description": "Blokujte domény hostující materiál o pohlavním zneužívání dětí pomocí projektu Arachnid, který provozuje Kanadské centrum pro ochranu dětí. Při zablokování domény se do projektu Arachnid nepřenášejí žádné informace.",
-      "enable": "Blokovat materiál pro sexuální zneužívání dětí"
     }
   },
   "privacy": {
@@ -749,8 +724,7 @@
       "updated": "Aktualizováno <1>{{ago}}</1>",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "NextDNS blokační seznam Reklamy & Trackery",
-          "description": "Komplexní seznam k blokování reklam a trackerů ve všech zemích. Toto je doporučený seznam pro začátek."
+          "name": "NextDNS blokační seznam Reklamy & Trackery"
         }
       },
       "sortBy": {
@@ -927,7 +901,6 @@
       "required": "Zadejte prosím doménu.",
       "ip": "Zadejte prosím doménu, nikoli IP adresu.",
       "invalid": "Zadejte platnou doménu.",
-      "tld": "Vypadá to, že se pokoušíte blokovat celou TLD, použijte funkci Blokovat TLD v sekci Zabezpečení.",
       "exists": "Tato doména již byla přidána."
     },
     "empty": "Zatím žádné domény.",
@@ -1305,6 +1278,11 @@
       "confirm": {
         "text": "Určitě chcete opustit <1>{{name}}</1>? Tuto akci nelze vzít zpět."
       }
+    },
+    "csam": {
+      "name": "Blokovat materiál pro sexuální zneužívání dětí",
+      "description": "Blokujte domény hostující materiál o pohlavním zneužívání dětí pomocí projektu Arachnid, který provozuje Kanadské centrum pro ochranu dětí. Při zablokování domény se do projektu Arachnid nepřenášejí žádné informace.",
+      "enable": "Blokovat materiál pro sexuální zneužívání dětí"
     }
   }
 }

@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "beta",
     "cancel": "Peru",
     "add": "Lisää",
     "save": "Tallenna",
@@ -680,11 +679,6 @@
       "description": "Estä miljoonat AI-teknologiamme havaitsemat uhat — AI-moottorimme, joka on suunniteltu alusta alkaen DNS:lle satojen signaalien, teratavujen koulutustietojen ja reaaliaikaisen päätöksenteon avulla.",
       "enable": "Ota tekoälyohjattu uhkien tunnistus käyttöön"
     },
-    "googleSafeBrowsing": {
-      "name": "Googlen selaussuoja",
-      "description": "Estä haittaohjelmat ja tietojenkalasteluverkkotunnukset Google-selaussuojan avulla — tekniikka, joka tutkii miljardeja URL-osoitteita päivässä etsimällä vaarallisia verkkosivustoja. Toisin kuin joissakin selaimissa upotettu versio, tämä ei liitä julkista IP-osoitettasi uhkiin eikä salli eston kiertämistä.",
-      "enable": "Ota Googlen selaussuoja käyttöön"
-    },
     "cryptojacking": {
       "name": "Kryptojackaus-suojaus",
       "description": "Estä laitteidesi luvaton käyttö kryptovaluutan louhintaan.",
@@ -705,11 +699,6 @@
       "description": "Estä haitallisten toimijoiden rekisteröimät verkkotunnukset, jotka on kohdistettu käyttäjille, jotka kirjoittavat verkkosivuston osoitteen väärin selaimeensa — esim. gooogle.fi google.fi:n sijaan.",
       "enable": "Ota kirjoitusvirheiden suojaus käyttöön"
     },
-    "dga": {
-      "name": "Verkkotunnusten luontialgoritmien (DGA) suojaus",
-      "description": "Estä eri haittaohjelmaperheissä havaitut toimialueiden luontialgoritmien (DGA) luomat toimialueet, joita voidaan käyttää kohtaamispisteinä komento- ja ohjauspalvelimiensa kanssa.",
-      "enable": "Ota verkkotunnusten luontialgoritmien suojaus käyttöön"
-    },
     "nrd": {
       "name": "Estä vastarekisteröidyt verkkotunnukset (NRD)",
       "description": "Estä alle 30 päivää sitten rekisteröidyt verkkotunnukset. Haitallisten toimijoiden tiedetään suosivan näitä verkkotunnuksia käynnistämään haitallisia kampanjoita.",
@@ -725,20 +714,6 @@
       "name": "Estä pysäköidyt verkkotunnukset",
       "description": "Pysäköidyt verkkotunnukset ovat yhden sivun verkkosivustoja, jotka ovat usein täynnä mainoksia ja joilla ei ole arvoa. Pysäköidyn verkkotunnuksen kaupallistaminen voi joskus sekoittua epäilyttäviin käytäntöihin ja haitalliseen sisältöön.",
       "enable": "Estä pysäköidyt verkkotunnukset"
-    },
-    "tld": {
-      "name": "Estä ylätason verkkotunnukset (TLD)",
-      "description": "Estä kaikki tietyille aluetunnuksille kuuluvat verkkotunnukset ja aliverkkotunnukset.",
-      "add": "Lisää TLD",
-      "sections": {
-        "spamhaus": "Spamhaus Useimmat väärinkäytetyt TLD:t",
-        "all": "Kaikki TLD:t"
-      }
-    },
-    "csam": {
-      "name": "Estä lasten seksuaalisen hyväksikäytön materiaali",
-      "description": "Estä lasten seksuaalisen hyväksikäytön materiaalia isännöivät verkkotunnukset Canadian Centre for Child Protectionin ylläpitämän Project Arachnidin avulla. Tietoja ei lähetetä takaisin Project Arachnid -ohjelmaan, kun verkkotunnus on estetty.",
-      "enable": "Estä lasten seksuaalisen hyväksikäytön materiaali"
     }
   },
   "privacy": {
@@ -749,8 +724,7 @@
       "updated": "Päivitetty <1>{{ago}}</1>",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "NextDNS mainosten ja seurantojen estoluettelo",
-          "description": "Kattava estolista mainosten ja seurantojen estämiseen kaikissa maissa. Tämä on suositeltu aloituslista."
+          "name": "NextDNS mainosten ja seurantojen estoluettelo"
         }
       },
       "sortBy": {
@@ -927,7 +901,6 @@
       "required": "Anna verkkotunnus.",
       "ip": "Anna verkkotunnus, ei IP-osoite.",
       "invalid": "Anna kelvollinen verkkotunnus.",
-      "tld": "Näyttää siltä, että yrität estää kokonaisen aluetunnuksen. Käytä Suojaus-osion Estä aluetunnuksia -ominaisuutta.",
       "exists": "Tämä verkkotunnus on jo lisätty."
     },
     "empty": "Ei verkkotunnuksia vielä.",
@@ -1305,6 +1278,11 @@
       "confirm": {
         "text": "Haluatko varmasti jättää <1>{{name}}</1>? Tätä toimintoa ei voi kumota."
       }
+    },
+    "csam": {
+      "name": "Estä lasten seksuaalisen hyväksikäytön materiaali",
+      "description": "Estä lasten seksuaalisen hyväksikäytön materiaalia isännöivät verkkotunnukset Canadian Centre for Child Protectionin ylläpitämän Project Arachnidin avulla. Tietoja ei lähetetä takaisin Project Arachnid -ohjelmaan, kun verkkotunnus on estetty.",
+      "enable": "Estä lasten seksuaalisen hyväksikäytön materiaali"
     }
   }
 }

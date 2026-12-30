@@ -236,33 +236,8 @@ fun GenericListScreen(
                     memberships = memberships,
                 )
             }
-            val rows = remember(filteredItems, listSetting) {
-                if (listSetting.apiFeature == "tlds") {
-                    buildList<ResourceRow> {
-                        val spamhaus = filteredItems.filter { it.spamhausRank > 0 }
-                        val regular = filteredItems.filterNot { it.spamhausRank > 0 }
-                        if (spamhaus.isNotEmpty()) {
-                            add(
-                                ResourceRow.Header(
-                                    "spamhaus",
-                                    Locales.getString("security", "tld", "sections", "spamhaus"),
-                                )
-                            )
-                            addAll(spamhaus.map(ResourceRow::Item))
-                        }
-                        if (regular.isNotEmpty()) {
-                            add(
-                                ResourceRow.Header(
-                                    "all",
-                                    Locales.getString("security", "tld", "sections", "all"),
-                                )
-                            )
-                            addAll(regular.map(ResourceRow::Item))
-                        }
-                    }
-                } else {
-                    filteredItems.map(ResourceRow::Item)
-                }
+            val rows: List<ResourceRow> = remember(filteredItems) {
+                filteredItems.map(ResourceRow::Item)
             }
 
             LazyColumn(

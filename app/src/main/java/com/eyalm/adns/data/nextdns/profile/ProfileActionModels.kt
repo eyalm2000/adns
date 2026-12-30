@@ -7,13 +7,13 @@ import com.google.gson.JsonObject
 private val securityBooleanKeys = listOf(
     "threatIntelligenceFeeds",
     "aiThreatDetection",
-    "googleSafeBrowsing",
     "cryptojacking",
     "dnsRebinding",
     "idnHomographs",
     "typosquatting",
-    "dga",
+    "algorithmicallyGeneratedDomains",
     "nrd",
+    "newlyActiveDomains",
     "freeHostingDomains",
     "ddns",
     "tunnelingEndpoints",
@@ -26,7 +26,6 @@ private val securityBooleanKeys = listOf(
     "decentralizedWebGateways",
     "highRiskTlds",
     "parking",
-    "csam",
 )
 
 private val parentalBooleanKeys = listOf(
@@ -51,9 +50,7 @@ fun JsonObject.toDuplicateProfilePayload(newName: String): JsonObject {
         addProperty("name", newName.trim())
         add(
             "security",
-            security.copyFields(securityBooleanKeys).apply {
-                add("tlds", security.itemReferences("tlds", listOf("id")))
-            },
+            security.copyFields(securityBooleanKeys),
         )
         add(
             "privacy",

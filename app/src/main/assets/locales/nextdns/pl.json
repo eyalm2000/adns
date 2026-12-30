@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "beta",
     "preview": "Wczesny dostęp",
     "cancel": "Anuluj",
     "add": "Dodaj",
@@ -701,11 +700,6 @@
       "description": "Blokuj miliony zagrożeń wykrytych przez naszą technologię AI — autorski silnik AI zaprojektowany od podstaw dla DNS, wykorzystujący setki sygnałów, terabajty danych treningowych i podejmujący decyzje w czasie rzeczywistym. Obejmuje homografy IDN, typosquatting, combosquatting, domeny DGA, podszywanie się pod marki, wykradanie danych uwierzytelniających, dystrybucję złośliwego oprogramowania oraz witryny wykorzystywane jako przykrywka dla złośliwej infrastruktury.",
       "enable": "Włącz wykrywanie zagrożeń oparte na AI"
     },
-    "googleSafeBrowsing": {
-      "name": "Bezpieczne przeglądanie Google",
-      "description": "Blokuj domeny rozpowszechniające złośliwe oprogramowanie i wyłudzające informacje dzięki funkcji Bezpieczne przeglądanie Google — technologii, która codziennie sprawdza miliardy adresów URL w poszukiwaniu niebezpiecznych witryn. W przeciwieństwie do wersji wbudowanej w niektóre przeglądarki nie wiąże ona twojego publicznego adresu IP z zagrożeniami i nie pozwala ominąć blokady.",
-      "enable": "Włącz Bezpieczne przeglądanie Google"
-    },
     "cryptojacking": {
       "name": "Wydobywanie kryptowalut",
       "description": "Blokuj domeny używane do wydobywania kryptowalut, aby pomóc zapobiegać kryptojackingowi — nieautoryzowanemu wykorzystywaniu twoich urządzeń do wydobywania kryptowalut.",
@@ -726,11 +720,6 @@
       "description": "Blokuj domeny zarejestrowane przez cyberprzestępców z myślą o użytkownikach, którzy błędnie wpisują adres witryny w przeglądarce — np. gooogle.com zamiast google.com.",
       "enable": "Blokuj typosquatting"
     },
-    "dga": {
-      "name": "Algorytmy generowania domen",
-      "description": "Blokuj domeny tworzone przez algorytmy generowania domen (DGA) i wykorzystywane przez różne rodziny złośliwego oprogramowania jako punkty kontaktu z ich serwerami dowodzenia i kontroli.",
-      "enable": "Blokuj domeny DGA"
-    },
     "nrd": {
       "name": "Nowo zarejestrowane domeny",
       "description": "Blokuj domeny zarejestrowane mniej niż 30 dni temu. Domeny te są często wykorzystywane przez cyberprzestępców do prowadzenia złośliwych kampanii.",
@@ -746,20 +735,6 @@
       "name": "Zaparkowane domeny",
       "description": "Zaparkowane domeny to witryny zawierające jedną stronę, często wypełnione reklamami i pozbawione jakiejkolwiek wartości. Monetyzacja zaparkowanych domen może za pośrednictwem sieci reklamowych i przekierowań narażać odwiedzających na oszustwa, strony phishingowe i pobieranie złośliwych plików.",
       "enable": "Blokuj zaparkowane domeny"
-    },
-    "tld": {
-      "name": "Domeny najwyższego poziomu (TLD)",
-      "description": "Blokuj wszystkie domeny i subdomeny należące do określonych domen TLD.",
-      "add": "Dodaj TLD",
-      "sections": {
-        "spamhaus": "Najczęściej nadużywane TLD według Spamhaus",
-        "all": "Wszystkie domeny TLD"
-      }
-    },
-    "csam": {
-      "name": "Materiały przedstawiające seksualne wykorzystywanie dzieci (CSAM)",
-      "description": "Blokuj domeny z materiałami przedstawiającymi seksualne wykorzystywanie dzieci dzięki Project Arachnid, prowadzonemu przez Canadian Centre for Child Protection. Gdy domena jest blokowana, żadne informacje nie są przekazywane do Project Arachnid.",
-      "enable": "Blokuj materiały przedstawiające seksualne wykorzystywanie dzieci"
     },
     "newlyActiveDomains": {
       "name": "Nowo aktywne domeny",
@@ -827,8 +802,7 @@
       "updated": "Zaktualizowano <1></1>",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "Lista blokowania reklam i elementów śledzących od NextDNS",
-          "description": "Kompleksowa lista blokująca reklamy i elementy śledzące we wszystkich krajach. To zalecana lista na początek."
+          "name": "Lista blokowania reklam i elementów śledzących od NextDNS"
         }
       },
       "sortBy": {
@@ -1005,7 +979,6 @@
       "required": "Wpisz domenę.",
       "ip": "Wpisz domenę, a nie adres IP.",
       "invalid": "Wpisz prawidłową domenę.",
-      "tld": "Wygląda na to, że próbujesz zablokować całą domenę TLD. Użyj funkcji Domeny najwyższego poziomu (TLD) w sekcji Bezpieczeństwo.",
       "exists": "Ta domena została już dodana."
     },
     "empty": "Nie ma jeszcze domen.",
@@ -1393,6 +1366,11 @@
       "confirm": {
         "text": "Czy na pewno chcesz opuścić <1>{{name}}</1>? Tej czynności nie można cofnąć."
       }
+    },
+    "csam": {
+      "name": "Materiały przedstawiające seksualne wykorzystywanie dzieci (CSAM)",
+      "description": "Blokuj domeny z materiałami przedstawiającymi seksualne wykorzystywanie dzieci dzięki Project Arachnid, prowadzonemu przez Canadian Centre for Child Protection. Gdy domena jest blokowana, żadne informacje nie są przekazywane do Project Arachnid.",
+      "enable": "Blokuj materiały przedstawiające seksualne wykorzystywanie dzieci"
     }
   }
 }

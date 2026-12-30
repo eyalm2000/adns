@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "beta",
     "preview": "Acesso antecipado",
     "cancel": "Cancelar",
     "add": "Adicionar",
@@ -702,11 +701,6 @@
       "description": "Bloqueie milhões de ameaças detectadas por nossa tecnologia de IA — um mecanismo proprietário de IA projetado do zero para DNS, com centenas de sinais, terabytes de dados de treinamento e tomada de decisões em tempo real. Inclui homógrafos de IDN, typosquatting, combosquatting, domínios DGA, falsificação de identidade de marcas, roubo de credenciais, distribuição de malware e sites de fachada usados para ocultar infraestrutura maliciosa.",
       "enable": "Ativar detecção de ameaças orientada por IA"
     },
-    "googleSafeBrowsing": {
-      "name": "Navegação segura do Google",
-      "description": "Bloqueie domínios de malware e phishing usando a Navegação segura do Google — uma tecnologia que examina bilhões de URLs por dia em busca de sites não seguros. Ao contrário da versão integrada em alguns navegadores, esta não associa seu endereço IP público a ameaças e não permite contornar o bloqueio.",
-      "enable": "Ativar Navegação segura do Google"
-    },
     "cryptojacking": {
       "name": "Mineração de criptomoedas",
       "description": "Bloqueie domínios de mineração de criptomoedas para ajudar a prevenir o criptojacking — o uso não autorizado de seus dispositivos para minerar criptomoedas.",
@@ -727,11 +721,6 @@
       "description": "Bloqueie domínios registrados por pessoas mal-intencionadas para atingir usuários que digitam incorretamente o endereço de um site no navegador — por exemplo, gooogle.com em vez de google.com.",
       "enable": "Bloquear typosquatting"
     },
-    "dga": {
-      "name": "Algoritmos de geração de domínios",
-      "description": "Bloqueie domínios gerados por algoritmos de geração de domínios (DGA) e usados por diversas famílias de malware como pontos de encontro com seus servidores de comando e controle.",
-      "enable": "Bloquear domínios DGA"
-    },
     "nrd": {
       "name": "Domínios recém-registrados",
       "description": "Bloqueie domínios registrados há menos de 30 dias. Esses domínios são conhecidos por serem os preferidos de agentes de ameaças para lançar campanhas maliciosas.",
@@ -747,20 +736,6 @@
       "name": "Domínios estacionados",
       "description": "Domínios estacionados são sites de uma única página, geralmente repletos de anúncios e sem conteúdo útil. A monetização de domínios estacionados pode expor visitantes a golpes, páginas de phishing e downloads maliciosos por meio de redes de publicidade e redirecionamentos.",
       "enable": "Bloquear domínios estacionados"
-    },
-    "tld": {
-      "name": "Domínios de nível superior (TLDs)",
-      "description": "Bloqueie todos os domínios e subdomínios pertencentes a TLDs específicos.",
-      "add": "Adicionar um TLD",
-      "sections": {
-        "spamhaus": "TLDs mais usados de forma abusiva segundo o Spamhaus",
-        "all": "Todos os TLDs"
-      }
-    },
-    "csam": {
-      "name": "Material de abuso sexual infantil (CSAM)",
-      "description": "Bloqueie domínios que hospedam material de abuso sexual infantil com a ajuda do Project Arachnid, operado pelo Canadian Centre for Child Protection. Nenhuma informação é transmitida ao Project Arachnid quando um domínio é bloqueado.",
-      "enable": "Bloquear material de abuso sexual infantil"
     },
     "newlyActiveDomains": {
       "name": "Domínios recém-ativos",
@@ -828,8 +803,7 @@
       "updated": "Atualizada <1></1>",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "Lista de bloqueio de anúncios e rastreadores do NextDNS",
-          "description": "Uma lista de bloqueio abrangente para bloquear anúncios e rastreadores em todos os países. Esta é a lista de bloqueio recomendada para começar."
+          "name": "Lista de bloqueio de anúncios e rastreadores do NextDNS"
         }
       },
       "sortBy": {
@@ -1026,7 +1000,6 @@
       "required": "Digite um domínio.",
       "ip": "Digite um domínio, não um endereço IP.",
       "invalid": "Digite um domínio válido.",
-      "tld": "Parece que você está tentando bloquear um TLD inteiro. Use a funcionalidade “Domínios de nível superior (TLDs)” na seção Segurança.",
       "exists": "Este domínio já foi adicionado."
     },
     "empty": "Ainda não há domínios.",
@@ -1414,6 +1387,11 @@
       "confirm": {
         "text": "Tem certeza de que deseja sair de <1>{{name}}</1>? Esta ação não pode ser desfeita."
       }
+    },
+    "csam": {
+      "name": "Material de abuso sexual infantil (CSAM)",
+      "description": "Bloqueie domínios que hospedam material de abuso sexual infantil com a ajuda do Project Arachnid, operado pelo Canadian Centre for Child Protection. Nenhuma informação é transmitida ao Project Arachnid quando um domínio é bloqueado.",
+      "enable": "Bloquear material de abuso sexual infantil"
     }
   }
 }

@@ -17,20 +17,19 @@ data class NextDnsCreateProfileRequest(
     @SerializedName("name") val name: String,
     @SerializedName("security") val security: Map<String, Boolean> = mapOf(
         "threatIntelligenceFeeds" to true,
-        "googleSafeBrowsing" to true,
         "cryptojacking" to true,
         "idnHomographs" to true,
         "typosquatting" to true,
-        "dga" to true,
-        "csam" to true,
+        "algorithmicallyGeneratedDomains" to true,
     ),
     @SerializedName("privacy") val privacy: Map<String, Any> = mapOf(
         "blocklists" to listOf(mapOf("id" to "nextdns-recommended")),
         "disguisedTrackers" to true,
     ),
-    @SerializedName("settings") val settings: Map<String, Map<String, Boolean>> = mapOf(
+    @SerializedName("settings") val settings: Map<String, Any> = mapOf(
         "logs" to mapOf("enabled" to true),
         "performance" to mapOf("ecs" to true),
+        "csam" to true,
     ),
 ) {
     companion object {

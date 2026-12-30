@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "beta",
     "preview": "Truy cập sớm",
     "cancel": "Hủy",
     "add": "Thêm",
@@ -699,11 +698,6 @@
       "description": "Chặn hàng triệu mối đe dọa được phát hiện bằng công nghệ AI của chúng tôi — một bộ máy AI độc quyền được xây dựng từ đầu dành riêng cho DNS, với hàng trăm tín hiệu, hàng terabyte dữ liệu huấn luyện và khả năng ra quyết định theo thời gian thực. Bao gồm giả mạo IDN bằng ký tự giống nhau, lợi dụng lỗi gõ tên miền (typosquatting), ghép thêm từ vào tên thương hiệu (combosquatting), tên miền DGA, giả mạo thương hiệu, đánh cắp thông tin đăng nhập, phát tán phần mềm độc hại và các trang web mồi nhử dùng để che giấu hạ tầng độc hại.",
       "enable": "Bật phát hiện mối đe dọa bằng AI"
     },
-    "googleSafeBrowsing": {
-      "name": "Duyệt web an toàn của Google",
-      "description": "Chặn các tên miền phát tán phần mềm độc hại và lừa đảo bằng Duyệt web an toàn của Google — công nghệ kiểm tra hàng tỷ URL mỗi ngày để tìm các trang web không an toàn. Khác với phiên bản tích hợp trong một số trình duyệt, tính năng này không liên kết địa chỉ IP công cộng của bạn với các mối đe dọa và không cho phép bỏ qua lệnh chặn.",
-      "enable": "Bật Duyệt web an toàn của Google"
-    },
     "cryptojacking": {
       "name": "Đào tiền mã hóa",
       "description": "Chặn các tên miền dùng để đào tiền mã hóa, giúp ngăn chặn cryptojacking — hành vi sử dụng trái phép thiết bị của bạn để đào tiền mã hóa.",
@@ -724,11 +718,6 @@
       "description": "Chặn các tên miền do kẻ xấu đăng ký để nhắm vào người dùng gõ sai địa chỉ trang web trong trình duyệt — ví dụ: gooogle.com thay vì google.com.",
       "enable": "Chặn lợi dụng lỗi gõ tên miền"
     },
-    "dga": {
-      "name": "Thuật toán tạo tên miền",
-      "description": "Chặn các tên miền được tạo bằng thuật toán tạo tên miền (DGA) và được nhiều dòng phần mềm độc hại dùng làm điểm liên lạc với máy chủ chỉ huy và điều khiển.",
-      "enable": "Chặn tên miền DGA"
-    },
     "nrd": {
       "name": "Tên miền mới đăng ký",
       "description": "Chặn các tên miền được đăng ký chưa đầy 30 ngày. Kẻ xấu thường sử dụng những tên miền này để triển khai các chiến dịch độc hại.",
@@ -744,20 +733,6 @@
       "name": "Tên miền đỗ",
       "description": "Tên miền đỗ là các trang web chỉ có một trang, thường chứa đầy quảng cáo và không mang lại giá trị. Việc kiếm tiền từ tên miền đỗ có thể khiến người truy cập gặp các trò lừa đảo, trang giả mạo và tệp tải xuống độc hại thông qua mạng quảng cáo và chuyển hướng.",
       "enable": "Chặn tên miền đỗ"
-    },
-    "tld": {
-      "name": "Tên miền cấp cao nhất (TLD)",
-      "description": "Chặn tất cả tên miền và tên miền phụ thuộc các TLD cụ thể.",
-      "add": "Thêm TLD",
-      "sections": {
-        "spamhaus": "TLD bị lạm dụng nhiều nhất theo Spamhaus",
-        "all": "Tất cả TLD"
-      }
-    },
-    "csam": {
-      "name": "Nội dung xâm hại tình dục trẻ em (CSAM)",
-      "description": "Chặn các tên miền lưu trữ nội dung xâm hại tình dục trẻ em với sự hỗ trợ của Project Arachnid, do Trung tâm Bảo vệ Trẻ em Canada vận hành. Không có thông tin nào được gửi lại cho Project Arachnid khi một tên miền bị chặn.",
-      "enable": "Chặn nội dung xâm hại tình dục trẻ em"
     },
     "newlyActiveDomains": {
       "name": "Tên miền mới hoạt động",
@@ -824,8 +799,7 @@
       "updated": "Đã cập nhật <1></1>",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "Danh sách chặn quảng cáo và trình theo dõi NextDNS",
-          "description": "Danh sách chặn toàn diện dành cho quảng cáo và trình theo dõi ở mọi quốc gia. Đây là danh sách chặn được đề xuất khi bắt đầu sử dụng."
+          "name": "Danh sách chặn quảng cáo và trình theo dõi NextDNS"
         }
       },
       "sortBy": {
@@ -1002,7 +976,6 @@
       "required": "Vui lòng nhập tên miền.",
       "ip": "Vui lòng nhập tên miền, không phải địa chỉ IP.",
       "invalid": "Vui lòng nhập tên miền hợp lệ.",
-      "tld": "Có vẻ như bạn đang muốn chặn toàn bộ một TLD. Hãy sử dụng tính năng Tên miền cấp cao nhất (TLD) trong phần Bảo mật.",
       "exists": "Tên miền này đã được thêm vào."
     },
     "empty": "Chưa có tên miền nào.",
@@ -1384,6 +1357,11 @@
       "confirm": {
         "text": "Bạn có chắc muốn rời khỏi <1>{{name}}</1>? Thao tác này không thể hoàn tác."
       }
+    },
+    "csam": {
+      "name": "Nội dung xâm hại tình dục trẻ em (CSAM)",
+      "description": "Chặn các tên miền lưu trữ nội dung xâm hại tình dục trẻ em với sự hỗ trợ của Project Arachnid, do Trung tâm Bảo vệ Trẻ em Canada vận hành. Không có thông tin nào được gửi lại cho Project Arachnid khi một tên miền bị chặn.",
+      "enable": "Chặn nội dung xâm hại tình dục trẻ em"
     }
   }
 }

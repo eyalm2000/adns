@@ -6,32 +6,30 @@ object NextDnsSettingRegistry {
         settings = listOf(
             booleanSetting("security", "threatIntelligenceFeeds", "security", "feeds"),
             booleanSetting("security", "aiThreatDetection", "security", "ai"),
-            booleanSetting("security", "googleSafeBrowsing", "security", "googleSafeBrowsing"),
             booleanSetting("security", "nrd", "security", "nrd"),
-            booleanSetting("security", "newlyActiveDomains", "security", "newlyActiveDomains", FeatureMaturity.EARLY_ACCESS),
-            booleanSetting("security", "freeHostingDomains", "security", "freeHostingDomains", FeatureMaturity.EARLY_ACCESS),
+            booleanSetting("security", "newlyActiveDomains", "security", "newlyActiveDomains"),
+            booleanSetting("security", "algorithmicallyGeneratedDomains", "security", "algorithmicallyGeneratedDomains"),
+            booleanSetting("security", "freeHostingDomains", "security", "freeHostingDomains"),
             booleanSetting("security", "ddns", "security", "ddns"),
-            booleanSetting("security", "tunnelingEndpoints", "security", "tunnelingEndpoints", FeatureMaturity.EARLY_ACCESS),
-            booleanSetting("security", "residentialHosting", "security", "residentialHosting", FeatureMaturity.EARLY_ACCESS),
-            booleanSetting("security", "untrustedCertificates", "security", "untrustedCertificates", FeatureMaturity.EARLY_ACCESS),
-            booleanSetting("security", "dataDropServices", "security", "dataDropServices", FeatureMaturity.EARLY_ACCESS),
+            booleanSetting("security", "tunnelingEndpoints", "security", "tunnelingEndpoints"),
+            booleanSetting("security", "untrustedCertificates", "security", "untrustedCertificates"),
+            booleanSetting("security", "residentialHosting", "security", "residentialHosting"),
+            booleanSetting("security", "dnsPayloadDelivery", "security", "dnsPayloadDelivery"),
+            booleanSetting("security", "dataDropServices", "security", "dataDropServices"),
             booleanSetting("security", "dnsDataExfiltration", "security", "dnsDataExfiltration", FeatureMaturity.UNRELEASED),
-            booleanSetting("security", "dnsPayloadDelivery", "security", "dnsPayloadDelivery", FeatureMaturity.EARLY_ACCESS),
             booleanSetting("security", "fastFluxNetworks", "security", "fastFluxNetworks", FeatureMaturity.UNRELEASED),
             booleanSetting("security", "dnsRebinding", "security", "dnsRebinding"),
             booleanSetting("security", "cryptojacking", "security", "cryptojacking"),
-            booleanSetting("security", "decentralizedWebGateways", "security", "decentralizedWebGateways", FeatureMaturity.EARLY_ACCESS),
+            booleanSetting("security", "decentralizedWebGateways", "security", "decentralizedWebGateways"),
+            booleanSetting("security", "highRiskTlds", "security", "highRiskTlds"),
             booleanSetting("security", "parking", "security", "parked"),
-            booleanSetting("security", "highRiskTlds", "security", "highRiskTlds", FeatureMaturity.EARLY_ACCESS),
-            booleanSetting("security", "dga", "security", "dga"),
-            booleanSetting("security", "csam", "security", "csam"),
         ),
     )
 
     val privacy = SettingsPageSpec(
         page = "privacy",
         settings = listOf(
-            booleanSetting("privacy", "rotatingAdDomains", "privacy", "rotatingAds", maturity = FeatureMaturity.EARLY_ACCESS),
+            booleanSetting("privacy", "rotatingAdDomains", "privacy", "rotatingAds"),
             booleanSetting("privacy", "disguisedTrackers", "privacy", "disguised"),
             booleanSetting("privacy", "allowAffiliate", "privacy", "affiliate"),
         ),
@@ -148,7 +146,6 @@ object NextDnsSettingRegistry {
                     titlePath = listOf("settings", "ageVerification", "name"),
                     descriptionPath = listOf("settings", "ageVerification", "description"),
                 ),
-                isBeta = true
             ),
             BooleanSettingSpec(
                 id = SettingId("settings.web3"),
@@ -157,8 +154,8 @@ object NextDnsSettingRegistry {
                     titlePath = listOf("settings", "web3", "name"),
                     descriptionPath = listOf("settings", "web3", "description"),
                 ),
-                isBeta = true
             ),
+            booleanSetting("settings", "csam", "settings", "csam"),
         ),
     )
 }

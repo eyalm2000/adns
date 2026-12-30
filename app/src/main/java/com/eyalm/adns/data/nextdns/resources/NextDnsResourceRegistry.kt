@@ -81,17 +81,7 @@ data class NextDnsResourceSpec(
 }
 
 object NextDnsResourceRegistry {
-    val security = listOf(
-        NextDnsResourceSpec(
-            apiPage = "security",
-            apiFeature = "tlds",
-            localeCategory = "security",
-            localeKey = "tld",
-            source = NextDnsResourceSource.SERVER,
-            localePath = emptyList(),
-            parentPage = NextDnsResourceSpec.ParentPage.SECURITY,
-        ),
-    )
+    val security: List<NextDnsResourceSpec> = emptyList()
 
     val privacy = listOf(
         NextDnsResourceSpec(

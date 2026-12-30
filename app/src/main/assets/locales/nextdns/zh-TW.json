@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "測試版",
     "preview": "搶先體驗",
     "cancel": "取消",
     "add": "新增",
@@ -699,11 +698,6 @@
       "description": "封鎖由我們的 AI 技術偵測到的數百萬個威脅——這是專為 DNS 從零設計的專有 AI 引擎，結合數百個訊號、TB 級訓練資料與即時決策能力。涵蓋 IDN 同形異義字、誤植網域、組合式網域搶註、DGA 網域、品牌仿冒、認證資料竊取、惡意軟體散布，以及用於掩蓋惡意基礎設施的偽裝網站。",
       "enable": "啟用 AI 驅動的威脅偵測"
     },
-    "googleSafeBrowsing": {
-      "name": "Google 安全瀏覽",
-      "description": "使用 Google 安全瀏覽封鎖惡意軟體和網路釣魚網域。這項技術每天檢查數十億個網址，以找出不安全的網站。與部分瀏覽器內建的版本不同，此功能不會將你的公開 IP 位址與威脅建立關聯，也不允許略過封鎖。",
-      "enable": "啟用 Google 安全瀏覽"
-    },
     "cryptojacking": {
       "name": "加密貨幣挖礦",
       "description": "封鎖用於加密貨幣挖礦的網域，協助防範挖礦劫持，也就是未經授權使用你的裝置挖掘加密貨幣的行為。",
@@ -724,11 +718,6 @@
       "description": "封鎖惡意人士註冊的網域，這些網域以在瀏覽器中輸錯網址的使用者為目標，例如將 google.com 誤輸為 gooogle.com。",
       "enable": "封鎖誤植網域"
     },
-    "dga": {
-      "name": "網域生成演算法",
-      "description": "封鎖由網域生成演算法（DGA）產生的網域，這些網域被各類惡意軟體用作與其命令與控制伺服器的聯絡點。",
-      "enable": "封鎖 DGA 網域"
-    },
     "nrd": {
       "name": "新註冊網域",
       "description": "封鎖註冊未滿 30 天的網域。攻擊者經常使用這類網域發動惡意活動。",
@@ -744,20 +733,6 @@
       "name": "停放網域",
       "description": "停放網域通常是充斥廣告、沒有實質價值的單頁網站。停放網域的營利機制可能透過廣告網路和重新導向，讓訪客接觸到詐騙、網路釣魚頁面及惡意下載。",
       "enable": "封鎖停放網域"
-    },
-    "tld": {
-      "name": "頂級網域（TLD）",
-      "description": "封鎖屬於指定 TLD 的所有網域和子網域。",
-      "add": "新增 TLD",
-      "sections": {
-        "spamhaus": "Spamhaus 統計的濫用最嚴重 TLD",
-        "all": "所有 TLD"
-      }
-    },
-    "csam": {
-      "name": "兒童性虐待素材（CSAM）",
-      "description": "透過加拿大兒童保護中心營運的 Project Arachnid，封鎖託管兒童性虐待素材的網域。封鎖網域時，不會向 Project Arachnid 傳送任何資訊。",
-      "enable": "封鎖兒童性虐待素材"
     },
     "newlyActiveDomains": {
       "name": "新活躍網域",
@@ -824,8 +799,7 @@
       "updated": "<1></1>已更新",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "NextDNS 廣告與追蹤器封鎖清單",
-          "description": "涵蓋所有國家廣告和追蹤器的完整封鎖清單，建議從這份清單開始使用。"
+          "name": "NextDNS 廣告與追蹤器封鎖清單"
         }
       },
       "sortBy": {
@@ -1002,7 +976,6 @@
       "required": "請輸入網域。",
       "ip": "請輸入網域，而不是 IP 位址。",
       "invalid": "請輸入有效的網域。",
-      "tld": "你似乎想封鎖整個 TLD，請使用「安全」頁面中的「頂級網域（TLD）」功能。",
       "exists": "此網域已新增。"
     },
     "empty": "尚無網域。",
@@ -1384,6 +1357,11 @@
       "confirm": {
         "text": "確定要離開 <1>{{name}}</1> 嗎？此操作無法復原。"
       }
+    },
+    "csam": {
+      "name": "兒童性虐待素材（CSAM）",
+      "description": "透過加拿大兒童保護中心營運的 Project Arachnid，封鎖託管兒童性虐待素材的網域。封鎖網域時，不會向 Project Arachnid 傳送任何資訊。",
+      "enable": "封鎖兒童性虐待素材"
     }
   }
 }

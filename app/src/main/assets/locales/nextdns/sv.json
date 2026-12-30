@@ -1,6 +1,5 @@
 {
   "global": {
-    "beta": "beta",
     "preview": "Tidig åtkomst",
     "cancel": "Avbryt",
     "add": "Lägg till",
@@ -702,11 +701,6 @@
       "description": "Blockera miljontals hot som upptäcks av vår AI-teknik – en egenutvecklad AI-motor byggd från grunden för DNS med hundratals signaler, terabyte av träningsdata och beslutsfattande i realtid. Omfattar IDN-homografer, typosquatting, combosquatting, DGA-domäner, varumärkesimitation, stöld av inloggningsuppgifter, spridning av skadlig programvara och täckwebbplatser som används för att dölja skadlig infrastruktur.",
       "enable": "Aktivera AI-baserad hotdetektering"
     },
-    "googleSafeBrowsing": {
-      "name": "Google Säker webbsökning",
-      "description": "Blockera domäner med skadlig programvara och nätfiske med hjälp av Google Säker webbsökning – en teknik som granskar miljarder webbadresser varje dag för att hitta osäkra webbplatser. Till skillnad från den version som finns inbyggd i vissa webbläsare kopplar den inte din offentliga IP-adress till hot och tillåter inte att blockeringen kringgås.",
-      "enable": "Aktivera Google Säker webbsökning"
-    },
     "cryptojacking": {
       "name": "Utvinning av kryptovaluta",
       "description": "Blockera domäner för utvinning av kryptovaluta för att hjälpa till att förhindra cryptojacking – obehörig användning av dina enheter för att utvinna kryptovaluta.",
@@ -727,11 +721,6 @@
       "description": "Blockera domäner som registrerats av illvilliga aktörer för att fånga upp användare som skriver fel webbadress i webbläsaren – till exempel gooogle.com i stället för google.com.",
       "enable": "Blockera typosquatting"
     },
-    "dga": {
-      "name": "Algoritmer för domängenerering",
-      "description": "Blockera domäner som skapas av algoritmer för domängenerering (DGA) och används av olika familjer av skadlig programvara för att kontakta deras kommando- och kontrollservrar.",
-      "enable": "Blockera DGA-domäner"
-    },
     "nrd": {
       "name": "Nyregistrerade domäner",
       "description": "Blockera domäner som registrerats för mindre än 30 dagar sedan. Dessa domäner är kända för att vara populära bland hotaktörer som genomför skadliga kampanjer.",
@@ -747,20 +736,6 @@
       "name": "Parkerade domäner",
       "description": "Parkerade domäner är webbplatser med en enda sida som ofta är fulla av annonser och saknar värdefullt innehåll. Intäktsgenerering från parkerade domäner kan utsätta besökare för bedrägerier, nätfiskesidor och skadliga nedladdningar via annonsnätverk och omdirigeringar.",
       "enable": "Blockera parkerade domäner"
-    },
-    "tld": {
-      "name": "Toppdomäner (TLD)",
-      "description": "Blockera alla domäner och underdomäner som tillhör vissa toppdomäner.",
-      "add": "Lägg till en toppdomän",
-      "sections": {
-        "spamhaus": "De mest missbrukade toppdomänerna enligt Spamhaus",
-        "all": "Alla toppdomäner"
-      }
-    },
-    "csam": {
-      "name": "Material med sexuella övergrepp mot barn (CSAM)",
-      "description": "Blockera domäner som innehåller material med sexuella övergrepp mot barn med hjälp av Project Arachnid, som drivs av Canadian Centre for Child Protection. Ingen information skickas tillbaka till Project Arachnid när en domän blockeras.",
-      "enable": "Blockera material med sexuella övergrepp mot barn"
     },
     "newlyActiveDomains": {
       "name": "Nyligen aktiva domäner",
@@ -828,8 +803,7 @@
       "updated": "Uppdaterad <1></1>",
       "blocklists": {
         "nextdns-recommended": {
-          "name": "NextDNS blockeringslista för annonser och spårare",
-          "description": "En omfattande blockeringslista för att blockera annonser och spårare i alla länder. Det här är den rekommenderade listan att börja med."
+          "name": "NextDNS blockeringslista för annonser och spårare"
         }
       },
       "sortBy": {
@@ -1027,7 +1001,6 @@
       "required": "Ange en domän.",
       "ip": "Ange en domän, inte en IP-adress.",
       "invalid": "Ange en giltig domän.",
-      "tld": "Det verkar som att du försöker blockera en hel toppdomän. Använd funktionen Toppdomäner (TLD) i avsnittet Säkerhet.",
       "exists": "Den här domänen har redan lagts till."
     },
     "empty": "Inga domäner ännu.",
@@ -1415,6 +1388,11 @@
       "confirm": {
         "text": "Är du säker på att du vill lämna <1>{{name}}</1>? Åtgärden kan inte ångras."
       }
+    },
+    "csam": {
+      "name": "Material med sexuella övergrepp mot barn (CSAM)",
+      "description": "Blockera domäner som innehåller material med sexuella övergrepp mot barn med hjälp av Project Arachnid, som drivs av Canadian Centre for Child Protection. Ingen information skickas tillbaka till Project Arachnid när en domän blockeras.",
+      "enable": "Blockera material med sexuella övergrepp mot barn"
     }
   }
 }
